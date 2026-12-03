@@ -1,154 +1,225 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Section 2: Systems — EPICS Dash 1</title>
-<meta name="description" content="Section 2 of EPICS Dash 1: your house as a system of systems. How the eight systems depend on each other, how each one fails, and the Loadout that gets it to 14 days. Free to read." />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EPICS | Engineered for Endurance</title>
+  <meta name="description" content="Does your home have an emergency plan? Learn the EPICS approach, evaluate your household's eight essential systems, and build endurance with the EPICS Black Box." />
+  <meta name="theme-color" content="#18251f" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/home.css?v=4" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<!-- NAV -->
-<nav class="site-nav">
-  <div class="nav-inner">
-    <a href="../index.html" class="nav-brand" aria-label="EPICS Dash 1 home">
-      <img src="../assets/img/logo.png" alt="EPICS" />
-      <div>
-        <div class="nav-brand-text">EPICS Dash 1</div>
-        <div class="nav-brand-sub">Engineered for Endurance</div>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a class="brand" href="./" aria-label="EPICS home">
+        <img src="assets/img/logo.png" alt="" />
+        <span class="brand-copy">
+          <strong>EPICS</strong>
+          <small>Engineered for Endurance</small>
+        </span>
+      </a>
+      <div class="nav-links">
+        <a href="#dash1">Dash 1</a>
+        <a href="#black-box">Black Box</a>
+        <a href="#about">About</a>
+        <a href="#hangar">The Hangar</a>
       </div>
-    </a>
-    <div class="nav-sections">
-      <a href="../s1/" class="nav-section-link"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
-      <a href="./" class="nav-section-link active" aria-current="page"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
-      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+      <a class="nav-cta" href="#eval">Book an Eval <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow eyebrow-light">EPICS <span></span> Engineered for Endurance</p>
+          <h1 id="hero-title">Does your home have an <em>emergency plan?</em></h1>
+          <p class="hero-text">Every aircraft has a Dash 1: the manual that explains its systems and the checklist for when one fails. Your home runs on systems too. EPICS Dash 1 is the plan for when your household's systems fail.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="s1/index.html">Read EPICS Dash 1 <span>&nbsp;·&nbsp;Free</span></a>
+            <a class="button button-orange" href="#eval">Book an In-Home Eval <span>&nbsp;·&nbsp;$495</span></a>
+          </div>
+        </div>
+        <aside class="hero-aside" aria-label="The eight household systems">
+          <div class="hero-aside-top"><span>EPICS DASH 1</span><span>HOUSEHOLD SYSTEMS</span></div>
+          <div class="system-orbit">
+            <div class="orbit-center"><span>ONE</span><strong>HOUSEHOLD</strong></div>
+            <div class="orbit-item orbit-1"><b>01</b> Power</div>
+            <div class="orbit-item orbit-2"><b>02</b> Air</div>
+            <div class="orbit-item orbit-3"><b>03</b> Water</div>
+            <div class="orbit-item orbit-4"><b>04</b> Food</div>
+            <div class="orbit-item orbit-5"><b>05</b> Health</div>
+            <div class="orbit-item orbit-6"><b>06</b> Security</div>
+            <div class="orbit-item orbit-7"><b>07</b> Comms</div>
+            <div class="orbit-item orbit-8"><b>08</b> Sanitation</div>
+          </div>
+          <div class="hero-aside-bottom"><span>UNDERSTAND THE SYSTEMS</span><span>PLAN FOR FAILURE</span></div>
+        </aside>
+      </div>
+      <div class="hero-bottomline"><span>HOUSEHOLD READINESS, BUILT AROUND THE SYSTEMS YOU DEPEND ON.</span><span>SOUTH JERSEY · DELAWARE VALLEY</span></div>
+    </section>
+
+    <!-- EIGHT SYSTEMS -->
+    <section class="section systems-section" id="systems" aria-labelledby="systems-title">
+      <div class="section-head">
+        <p class="eyebrow">The household, as a system</p>
+        <h2 id="systems-title">Your home depends on <em>eight essential systems.</em></h2>
+        <p class="section-intro">Most days, these systems work without much thought. But when one fails, the effects can reach far beyond that single system. EPICS examines each one and how they work together.</p>
+      </div>
+      <div class="systems-grid">
+        <a class="system-card" href="s2/power.html"><span class="card-number">01</span><div><h3>Power</h3><p>Electricity and backup power</p><span class="card-more">Free preview &rarr;</span></div></a>
+        <a class="system-card" href="s2/air.html"><span class="card-number">02</span><div><h3>Air</h3><p>Heating, cooling and air quality</p><span class="card-more">Free preview &rarr;</span></div></a>
+        <a class="system-card" href="s2/water.html"><span class="card-number">03</span><div><h3>Water</h3><p>Supply, storage and treatment</p><span class="card-more">Free preview &rarr;</span></div></a>
+        <a class="system-card" href="s2/food.html"><span class="card-number">04</span><div><h3>Food</h3><p>Storage and preparation</p><span class="card-more">Free preview &rarr;</span></div></a>
+        <a class="system-card" href="s2/health.html"><span class="card-number">05</span><div><h3>Health</h3><p>Medical needs and continuity</p><span class="card-more">Free preview &rarr;</span></div></a>
+        <a class="system-card" href="s2/security.html"><span class="card-number">06</span><div><h3>Security</h3><p>Household protection</p><span class="card-more">Free preview &rarr;</span></div></a>
+        <a class="system-card" href="s2/comms.html"><span class="card-number">07</span><div><h3>Comms</h3><p>Communication and information</p><span class="card-more">Free preview &rarr;</span></div></a>
+        <a class="system-card" href="s2/sanitation.html"><span class="card-number">08</span><div><h3>Sanitation</h3><p>Hygiene and waste management</p><span class="card-more">Free preview &rarr;</span></div></a>
+      </div>
+      <p class="systems-foot">EIGHT SYSTEMS. ONE HOUSEHOLD.</p>
+    </section>
+
+    <!-- THE CUSTOMER JOURNEY -->
+    <section class="journey-section" id="dash1" aria-labelledby="journey-title">
+      <div class="section journey-intro">
+        <div class="section-head">
+          <p class="eyebrow">EPICS Dash 1</p>
+          <h2 id="journey-title">One plan. <em>Three steps.</em></h2>
+          <p class="section-intro">EPICS Dash 1 is your household's emergency plan. Start by learning the principles, evaluate the systems your family depends on, then equip your home with a coordinated solution.</p>
+        </div>
+      </div>
+      <div class="journey-grid">
+        <article class="journey-card journey-learn">
+          <div class="journey-top"><span class="journey-number">01</span><span class="access-label access-free">Free</span></div>
+          <p class="journey-kicker">Learn</p>
+          <h3>Doctrine</h3>
+          <p class="journey-desc">Start with the principles of household endurance. Understand the eight essential systems and how they work together.</p>
+          <p class="journey-detail">Section 1 of EPICS Dash 1</p>
+          <a class="text-link" href="s1/index.html">Read Doctrine <span aria-hidden="true">→</span></a>
+        </article>
+
+        <article class="journey-card journey-evaluate" id="eval">
+          <div class="journey-top"><span class="journey-number">02</span><span class="access-label access-paid">$495</span></div>
+          <p class="journey-kicker">Evaluate</p>
+          <h3>Systems + EPICS Eval</h3>
+          <p class="journey-desc">Understand how each system works, how it can fail, what it needs, and how to maintain it. The complete Systems section is provided after your in-home Eval.</p>
+          <div class="eval-includes">
+            <strong>The in-home Eval</strong>
+            <ul>
+              <li>Assessment of all eight systems</li>
+              <li>Household endurance measured system by system</li>
+              <li>Weaknesses and critical dependencies identified</li>
+              <li>Information to build your own household emergency plan</li>
+            </ul>
+          </div>
+          <p class="journey-detail">Section 2 of EPICS Dash 1 · Included with the completed Eval</p>
+          <a class="text-link" href="mailto:alex@epics.consulting?subject=Book%20an%20EPICS%20Eval">Book an In-Home Eval <span aria-hidden="true">→</span></a>
+          <p class="price-note">The $495 Eval fee is credited toward an EPICS Black Box purchased within 60 days.</p>
+        </article>
+
+        <article class="journey-card journey-equip" id="black-box">
+          <div class="journey-top"><span class="journey-number">03</span><span class="access-label access-product">From $7,500</span></div>
+          <p class="journey-kicker">Equip</p>
+          <h3>The EPICS Black Box</h3>
+          <p class="journey-desc">A modular, organized installation that brings your household's essential equipment together. Start with a standardized configuration, then modify it to fit your household and home.</p>
+          <div class="checklist-callout">
+            <span class="checklist-mark" aria-hidden="true">✓</span>
+            <p>Every Black Box includes printed and laminated checklists (Section 3 of EPICS Dash 1) so that you know what to do when minutes matter most.</p>
+          </div>
+          <p class="blackbox-signoff">Configured for your household.<br /><em>Engineered for endurance.</em></p>
+          <a class="text-link" href="mailto:alex@epics.consulting?subject=EPICS%20Black%20Box">Explore the EPICS Black Box <span aria-hidden="true">→</span></a>
+        </article>
+      </div>
+      <div class="journey-bottom"><span>LEARN</span><i></i><span>EVALUATE</span><i></i><span>EQUIP</span></div>
+    </section>
+
+    <!-- AFTER THE EVAL -->
+    <section class="section paths-section" id="paths" aria-labelledby="paths-title">
+      <div class="section-head">
+        <p class="eyebrow">After the Eval</p>
+        <h2 id="paths-title">Your plan. <em>Your call.</em></h2>
+        <p class="section-intro">The Eval is worth doing on its own. When it's done, you know where your home stands and what it needs. How you get there is up to you.</p>
+      </div>
+      <div class="tree" role="list" aria-label="Three paths after the Eval">
+        <div class="tree-root">
+          <span class="tree-root-kicker">Start</span>
+          <strong>Your Eval results</strong>
+          <small>Where your home stands, system by system</small>
+        </div>
+        <div class="tree-branches">
+          <article class="tree-node" role="listitem"><span class="tree-letter">A</span><h3>Do it yourself</h3><p>Use your Eval results and Section 2 to buy and set up the equipment on your own schedule.</p></article>
+          <article class="tree-node" role="listitem"><span class="tree-letter">B</span><h3>The EPICS Black Box</h3><p>Have EPICS configure and install the equipment, with the emergency checklists that go with it.</p></article>
+          <article class="tree-node" role="listitem"><span class="tree-letter">C</span><h3>Custom Solutions</h3><p>Solar, batteries, wells, backup heating and cooling, and security, designed and coordinated by EPICS.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENDURANCE STANDARD -->
+    <section class="endurance-section" aria-labelledby="endurance-title">
+      <div class="endurance-inner">
+        <div class="endurance-copy">
+          <p class="eyebrow eyebrow-light">The EPICS standard</p>
+          <h2 id="endurance-title">Build toward <em>14 days.</em></h2>
+          <p>EPICS measures household endurance in days. Your overall endurance is determined by your weakest system. The Resilient standard is at least 14 days of essential household function across all eight systems.</p>
+        </div>
+        <div class="endurance-stat"><strong>14</strong><span>DAYS</span><small>THE RESILIENT STANDARD</small></div>
+      </div>
+    </section>
+
+    <!-- WHY EPICS / FOUNDER -->
+    <section class="section founder-section" id="about" aria-labelledby="founder-title">
+      <div class="founder-aside">
+        <p class="eyebrow">Why EPICS</p>
+        <div class="founder-quote-mark">“</div>
+        <p class="founder-aside-line">A professional, operational mindset for the systems your household depends on.</p>
+        <div class="founder-rule"></div>
+        <span>ENGINEERED FOR ENDURANCE</span>
+      </div>
+      <div class="founder-copy">
+        <h2 id="founder-title">Built on <em>operational experience.</em></h2>
+        <p class="founder-lead">EPICS brings a professional, operational mindset to the systems your household depends on.</p>
+        <p>EPICS was founded by a retired Air Force Lieutenant Colonel, Alex "Epic" MacPhail, a pilot with over 4,000 combat flight hours and multiple deployments around the world.</p>
+        <p>That experience, combined with formal education and years of operational leadership, informs how EPICS evaluates problems and develops solutions that work in the real world.</p>
+      </div>
+    </section>
+
+    <!-- THE HANGAR -->
+    <section class="hangar-section" id="hangar" aria-labelledby="hangar-title">
+      <div class="hangar-inner">
+        <div>
+          <p class="eyebrow eyebrow-light">The EPICS showroom</p>
+          <h2 id="hangar-title">The <em>Hangar.</em></h2>
+          <p>A physical space to explore EPICS products, see the Black Box, and experience household systems in person.</p>
+        </div>
+        <div class="coming-soon">Coming<br /><strong>Soon</strong></div>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing-section" aria-labelledby="closing-title">
+      <p class="eyebrow eyebrow-light">EPICS · Engineered for Endurance</p>
+      <h2 id="closing-title">Does your home have an <em>emergency plan?</em></h2>
+      <p>Your household depends on essential systems every day. EPICS helps you understand those systems, prepare for their failure, and build the endurance to keep your household operating.</p>
+      <div class="hero-actions">
+        <a class="button button-light" href="s1/index.html">Read EPICS Dash 1 <span>&nbsp;·&nbsp;Free</span></a>
+        <a class="button button-orange" href="#eval">Book an In-Home Eval <span>&nbsp;·&nbsp;$495</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="footer-brand" href="./">EPICS <span>Engineered for Endurance</span></a>
+      <div class="footer-service"><strong>Service area</strong><br />South Jersey and the greater Delaware Valley region</div>
+      <div class="footer-contact"><strong>Contact</strong><br /><a href="mailto:alex@epics.consulting">alex@epics.consulting</a></div>
     </div>
-    <div class="nav-actions">
-      <a href="../contents.html">Contents</a>
-      <a href="../index.html#eval" class="btn-nav-cta">Book an Eval</a>
-    </div>
-  </div>
-</nav>
-
-<!-- HEADER -->
-<header class="page-header">
-  <div class="page-header-inner">
-    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 2</div>
-    <h1 class="page-title">Systems</h1>
-    <p class="page-tagline">Your house, system by system: what it runs on, how it fails, and what to have on hand.</p>
-    <span class="access-badge">Free preview</span>
-  </div>
-</header>
-
-<!-- IN-PAGE CONTENTS -->
-<div class="page-contents">
-  <div class="page-contents-inner">
-    <span class="page-contents-label">2.0</span>
-    <a href="#system-of-systems">2.0.1 System of Systems</a>
-    <a href="#layout">2.0.2 How Each Chapter Works</a>
-    <a href="#loadouts">2.0.3 Loadouts</a>
-    <a href="#chapters">2.1–2.8 The Systems</a>
-  </div>
-</div>
-
-<main class="doc">
-
-<section class="doc-section">
-  <div class="section-ref">2.0 · Introduction</div>
-  <h2 class="section-title">Introduction</h2>
-
-  <!-- 2.0.1 -->
-  <div class="subsection" id="system-of-systems">
-    <div class="subsection-ref">2.0.1</div>
-    <h3 class="subsection-title">The House as a System of Systems</h3>
-    <p>Section 1 is the doctrine: how each system should work. Section 2 is the hardware: what your house actually runs on, how it breaks, and what to keep on hand.</p>
-    <p>A pilot doesn't learn the hydraulic system in isolation. They learn what it powers, what powers it, and what else goes when it goes. A house works the same way. Pull one system and you find it wired into three others.</p>
-    <p>Power is the one wired into everything:</p>
-
-    <table class="load-table">
-      <thead><tr><th>When the power goes</th><th>You also lose</th></tr></thead>
-      <tbody>
-        <tr><td>Air</td><td>The furnace blower and igniter, the air conditioning, and every fan in the house.</td></tr>
-        <tr><td>Water</td><td>The well pump, if you have one. Municipal pressure, if the pumping stations go down too.</td></tr>
-        <tr><td>Food</td><td>The refrigerator, the freezer and an electric stove.</td></tr>
-        <tr><td>Health</td><td>CPAPs, oxygen concentrators and anything kept in the fridge, like insulin.</td></tr>
-        <tr><td>Security</td><td>Cameras, motion lights and the alarm panel, unless they have backup.</td></tr>
-        <tr><td>Comms</td><td>Internet, home phones and, within hours, the cell towers.</td></tr>
-        <tr><td>Sanitation</td><td>The sump pump, and the ejector pump in a basement bathroom.</td></tr>
-      </tbody>
-    </table>
-
-    <p>Water is the second hub: Food, Health and Sanitation all draw on it. That's why the weakest-system rule from Section 1 matters so much. <strong>A failure rarely stays in one system.</strong></p>
-  </div>
-
-  <!-- 2.0.2 -->
-  <div class="subsection" id="layout">
-    <div class="subsection-ref">2.0.2</div>
-    <h3 class="subsection-title">How Each Chapter Works</h3>
-    <p>Every system in Section 2 follows the same four parts, in the same order, so you always know where to look:</p>
-    <ul class="rules">
-      <li><strong>.1 Overview.</strong> What the system is in a typical South Jersey house, and what it depends on.</li>
-      <li><strong>.2 Failure Modes.</strong> The specific ways it breaks. Most of them are quiet.</li>
-      <li><strong>.3 Loadout.</strong> The equipment that gets the system to 14 days. Included with the Eval.</li>
-      <li><strong>.4 Maintenance Checklist.</strong> One short list. Equipment you never check is equipment you don't have. Included with the Eval.</li>
-    </ul>
-    <p>The numbers follow the same rule as the rest of the manual. 2.3 is Water, so 2.3.3 is the Water Loadout.</p>
-  </div>
-
-  <!-- 2.0.3 -->
-  <div class="subsection" id="loadouts">
-    <div class="subsection-ref">2.0.3</div>
-    <h3 class="subsection-title">Loadouts</h3>
-    <p>A Loadout is the equipment EPICS recommends for one system: the specific products we would put in our own house, chosen to work together and to reach the 14-day standard.</p>
-    <p>The Loadouts and maintenance checklists are included with the <a href="../index.html#eval">EPICS Eval</a>. The overview and failure modes of every system are free to read here. The Eval measures where your house stands, and the Loadouts show what it takes to close the gaps. After that, it's your call:</p>
-    <ul class="rules">
-      <li><strong>Do it yourself.</strong> Every Loadout lists the products, what each one is for and what it costs. Everything you need to build it on your own.</li>
-      <li><strong>The EPICS Black Box.</strong> The coordinated equipment, configured for your household and organized around one cabinet, with Section 3: Emergency Procedures written around it.</li>
-      <li><strong>Custom Solutions.</strong> Solar, batteries, wells, backup heating and cooling, and security, coordinated by EPICS.</li>
-    </ul>
-    <p>Whichever path you choose, the standard is the same.</p>
-
-  </div>
-</section>
-
-<!-- 2.1–2.8 -->
-<section class="doc-section" id="chapters">
-  <div class="section-ref">2.1 – 2.8 · The Systems</div>
-  <h2 class="section-title">The Systems</h2>
-
-  <div class="chapters">
-    <a class="chapter" href="power.html"><div class="chapter-num">2.1</div><div class="chapter-name">Power</div><p>Grid, generators, batteries and fuel.</p><div class="chapter-status">Preview &rarr;</div></a>
-    <a class="chapter" href="air.html"><div class="chapter-num">2.2</div><div class="chapter-name">Air</div><p>Heat, cooling, filtration and CO detection.</p><div class="chapter-status">Preview &rarr;</div></a>
-    <a class="chapter" href="water.html"><div class="chapter-num">2.3</div><div class="chapter-name">Water</div><p>Storage, sources and treatment.</p><div class="chapter-status">Preview &rarr;</div></a>
-    <a class="chapter" href="food.html"><div class="chapter-num">2.4</div><div class="chapter-name">Food</div><p>The living pantry, cooking and reserves.</p><div class="chapter-status">Preview &rarr;</div></a>
-    <a class="chapter" href="health.html"><div class="chapter-num">2.5</div><div class="chapter-name">Health</div><p>Medications, first aid and emergency equipment.</p><div class="chapter-status">Preview &rarr;</div></a>
-    <a class="chapter" href="security.html"><div class="chapter-num">2.6</div><div class="chapter-name">Security</div><p>Doors, windows, lighting, cameras and alarms.</p><div class="chapter-status">Preview &rarr;</div></a>
-    <a class="chapter" href="comms.html"><div class="chapter-num">2.7</div><div class="chapter-name">Comms</div><p>Weather radio, two-way radios, satellite and print.</p><div class="chapter-status">Preview &rarr;</div></a>
-    <a class="chapter" href="sanitation.html"><div class="chapter-num">2.8</div><div class="chapter-name">Sanitation</div><p>Hygiene, waste, greywater and trash.</p><div class="chapter-status">Preview &rarr;</div></a>
-  </div>
-</section>
-
-</main>
-
-<!-- NEXT -->
-<div class="next-bar">
-  <div class="next-bar-inner">
-    <a href="power.html" class="next-bar-link">
-      <div class="next-bar-label">Next · 2.1</div>
-      <div class="next-bar-title">Power &rarr;</div>
-    </a>
-    <a href="../contents.html" class="btn btn-ghost">Contents</a>
-  </div>
-</div>
-
-<footer class="site-footer">
-  <div class="footer-brand">EPICS Dash 1</div>
-  <div class="footer-copy">Engineered for Endurance &middot; &copy; 2026 EPICS Consulting, LLC &middot; South Jersey</div>
-</footer>
-
+    <div class="footer-bottom"><span>EPICS Consulting, LLC</span><span>© 2026 EPICS Consulting, LLC. All rights reserved.</span></div>
+  </footer>
 </body>
 </html>
