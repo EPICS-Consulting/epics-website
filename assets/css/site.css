@@ -845,3 +845,14 @@ html { scroll-padding-top: 120px; }
   .s3-num { min-width: 2.7rem; }
 }
 .s3-note { font-size: 0.9rem; color: var(--text-mid); margin: 0.5rem 0 0.3rem; }
+
+/* ── Section 1 emergencies list ── */
+.emerg-list { list-style: none; padding: 0; margin: 1rem 0 0.5rem; border-top: 1px solid var(--border-light); }
+.emerg-list li { padding: 0.75rem 0 0.75rem 1rem; border-bottom: 1px solid var(--border-light); border-left: 3px solid var(--rust); margin-bottom: 0.4rem; background: var(--bg-data); }
+.emerg-list li strong { color: var(--text); }
+.emerg-chk { display: inline-block; margin-top: 0.3rem; font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.06em; color: var(--text-dim); }
+.emerg-chk a { color: var(--rust); text-decoration: none; border-bottom: 1px solid rgba(192,98,42,0.35); }
+.emerg-chk a:hover { border-bottom-color: var(--rust); }
+.toc-list.toc-vertical { grid-template-columns: 1fr; }
+.toc-list.toc-vertical a { border-bottom: 1px solid var(--border-light); padding: 0.45rem 0; }
+.toc-list.toc-vertical a:last-child { border-bottom: none; }

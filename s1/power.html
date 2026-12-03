@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>1.1 Power — EPICS Dash 1</title>
-<meta name="description" content="Power is the dependency system. The five stages of household power, generation, storage, conversion, distribution and regeneration, and how to put the right fuel on the right load. Free to read." />
+<meta name="description" content="1.1 Power: how household power is generated, stored, converted, distributed and regenerated, and the power emergencies EPICS plans for. Free to read." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+<link rel="stylesheet" href="../assets/css/site.css?v=16" />
 </head>
 <body>
 
@@ -23,9 +23,9 @@
       </div>
     </a>
     <div class="nav-sections">
-      <a href="./" class="nav-section-link active"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
-      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
-      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+      <a href="./" class="nav-section-link active" aria-current="page"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">The 8 Systems</div></a>
+      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">The Eval</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Emergency Procedures</div></a>
     </div>
     <div class="nav-actions">
       <a href="../contents.html">Contents</a>
@@ -37,10 +37,10 @@
 <!-- HEADER -->
 <header class="page-header">
   <div class="page-header-inner">
-    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; Doctrine</div>
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; The 8 Systems</div>
     <h1 class="page-title">1.1 Power</h1>
-    <p class="page-tagline">The dependency system. Every other system in the house runs on it.</p>
-    <span class="access-badge">Free to read</span>
+    <p class="page-tagline">Where the house gets its energy, how it stores it, and where it goes.</p>
+    <span class="access-badge">Free</span>
   </div>
 </header>
 
@@ -48,11 +48,13 @@
 <div class="page-contents">
   <div class="page-contents-inner">
     <span class="page-contents-label">1.1</span>
+    <a href="#overview">Overview</a>
     <a href="#generation">1.1.1 Generation</a>
     <a href="#storage">1.1.2 Storage</a>
     <a href="#conversion">1.1.3 Conversion</a>
     <a href="#distribution">1.1.4 Distribution</a>
     <a href="#regeneration">1.1.5 Regeneration</a>
+    <a href="#emergencies">1.1.6 Emergencies</a>
   </div>
 </div>
 
@@ -62,120 +64,87 @@
   <div class="section-ref">1.1 · Power</div>
   <h2 class="section-title">Power</h2>
 
-  <p class="lead">Power is the dependency system.</p>
-  <p>Every other system in this manual runs on it. Well pumps, furnace blowers, medical equipment, communications, refrigeration: none of them work without power. When the grid fails, it does not fail alone. It takes every dependent system down with it.</p>
-  <p>Outages measured in days, not hours, are a routine result of severe weather and an aging grid. The households that handle them well are the ones that understood the system before they needed it.</p>
-  <p><strong>Endurance is not about producing more power. It is about putting the right fuel on the right load, so the system stays stable under stress.</strong></p>
-  <p>Household power moves through five stages:</p>
-
-  <div class="chapters">
-    <a class="chapter" href="#generation">
-      <div class="chapter-num">1.1.1</div>
-      <div class="chapter-name">Generation</div>
-      <p>Where power enters the system: grid, solar or generator.</p>
-    </a>
-    <a class="chapter" href="#storage">
-      <div class="chapter-num">1.1.2</div>
-      <div class="chapter-name">Storage</div>
-      <p>Holds energy between generation and use: batteries and fuel.</p>
-    </a>
-    <a class="chapter" href="#conversion">
-      <div class="chapter-num">1.1.3</div>
-      <div class="chapter-name">Conversion</div>
-      <p>Turns stored energy into a usable form: inverter, grill, stove.</p>
-    </a>
-    <a class="chapter" href="#distribution">
-      <div class="chapter-num">1.1.4</div>
-      <div class="chapter-name">Distribution</div>
-      <p>Routes the right source to the right load.</p>
-    </a>
-    <a class="chapter" href="#regeneration">
-      <div class="chapter-num">1.1.5</div>
-      <div class="chapter-name">Regeneration</div>
-      <p>Refills the system so the cycle can repeat.</p>
-    </a>
+  <div class="subsection" id="overview">
+    <p>In a typical South Jersey house, every watt comes from the grid, through one meter and one panel. It runs more than people think of as electric: the gas furnace's blower, the sump pump, the well pump, the garage door. Many houses also have rooftop solar, most of it grid-tied. Gas or propane covers heat and cooking in most homes (<a href="air.html">1.2 Air</a>, <a href="food.html">1.4 Food</a>).</p>
+    <p>Every other system depends on power. Start with the critical loads, the few things that have to keep running. For most households that's the refrigerator, medical equipment, phones and radios, light, and a pump or two.</p>
   </div>
 
-  <!-- 1.1.1 -->
   <div class="subsection" id="generation">
     <div class="subsection-ref">1.1.1</div>
     <h3 class="subsection-title">Generation</h3>
-    <p>Generation is where power enters the system. For most households, that is the grid. It is reliable enough that people stop thinking about it, and that complacency is what makes an outage so disorienting. When the grid goes down, everything plugged into it goes down at the same time.</p>
-    <p>Solar is the most misunderstood source on the residential market. Most rooftop systems are grid-tied. When the grid drops, the inverter shuts off automatically to protect line workers. The panels may still be producing. You just can't use the power.</p>
-    <p>Solar only works in a grid-down environment if a battery sits between the panels and the house. Panels charge the battery. The battery runs the loads. Without panels, a battery runs down once. With panels, it becomes a system.</p>
-    <p>Generators produce more watts per dollar than any battery. If your household depends on a well pump, a sump pump or high-draw medical equipment, a generator is not optional. It is risk control.</p>
-
+    <p>Most households get all their power from the grid. When it goes down, everything on it goes down at once.</p>
+    <p>Most rooftop solar is grid-tied. When the grid drops, the inverter shuts off automatically to protect line workers. The panels may still produce, but the house can't use it. Solar works in an outage only with a battery between the panels and the house: the panels charge the battery, and the battery runs the loads.</p>
+    <p>Generators produce the most watts per dollar. A household that depends on a well pump, a sump pump or high-draw medical equipment needs one.</p>
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>Generators produce carbon monoxide, which can kill in minutes. Run them outdoors only, at least 20 feet from doors, windows and vents. Never in a garage, even with the door open. A battery-powered CO detector is mandatory equipment.</p></div>
+      <div class="nwc-body"><p>Generators produce carbon monoxide, which can kill in minutes. Run them outdoors only, at least 20 feet from doors, windows and vents, never in a garage. Keep a battery-powered CO detector in the house.</p></div>
     </div>
     <div class="nwc nwc-caution">
       <span class="nwc-label">Caution</span>
-      <div class="nwc-body"><p>Conventional generators put out unstable voltage that can damage phones, computers and medical devices. If you buy one generator, make it an inverter generator.</p></div>
+      <div class="nwc-body"><p>Conventional generators put out unstable voltage that can damage phones, computers and medical devices. Use an inverter generator.</p></div>
     </div>
   </div>
 
-  <!-- 1.1.2 -->
   <div class="subsection" id="storage">
     <div class="subsection-ref">1.1.2</div>
     <h3 class="subsection-title">Storage</h3>
-    <p>Storage is the buffer between generation and use. When generation stops, storage decides how long the house keeps running. Pilots always know their fuel state. A household should too.</p>
-    <p><strong>Electrical storage</strong> is measured two ways. Watt-hours are the size of the tank: they set runtime. Watts are the size of the pipe: they set what you can start and run. Size for critical loads first. A 2,000 watt-hour power station can cycle a refrigerator, run a CPAP for several nights and keep every phone in the house charged.</p>
-    <p><strong>Fuel</strong> is energy stored in chemical form. A full 20-lb propane tank holds roughly 430,000 BTUs, does not go bad, and connects to a grill, a camp stove, a heater or a generator. Keep two full tanks at all times. Running out of propane is a planning failure, not a supply problem. Gasoline is the opposite: it goes stale in months unless it is stabilized and rotated.</p>
-    <p><strong>Small batteries</strong> keep the small devices running. Keep alkalines for anything that takes them, lithium disposables for long-term storage (up to a 20-year shelf life), and solar-rechargeable AAs and AAAs to take the supply problem off the table.</p>
-
+    <p>Storage decides how long the house keeps running after generation stops.</p>
+    <p><strong>Electrical storage.</strong> Watt-hours set runtime. Watts set what you can start and run. Size for the critical loads first. A 2,000 watt-hour power station can cycle a refrigerator, run a CPAP for several nights and keep every phone in the house charged.</p>
+    <p><strong>Fuel.</strong> A full 20-lb propane tank holds about 430,000 BTUs, doesn't go bad, and runs a grill, a camp stove, a heater or a generator. Keep two full tanks. Gasoline goes stale in months unless it is stabilized and rotated.</p>
+    <p><strong>Small batteries.</strong> Alkalines for everyday devices, lithium disposables for long-term storage (up to a 20-year shelf life), and solar-rechargeable AAs and AAAs for resupply.</p>
     <div class="nwc">
       <span class="nwc-label">Note</span>
       <div class="nwc-body"><p>Store propane tanks upright, outdoors, shaded and away from the house. Never in a garage or basement.</p></div>
     </div>
   </div>
 
-  <!-- 1.1.3 -->
   <div class="subsection" id="conversion">
     <div class="subsection-ref">1.1.3</div>
     <h3 class="subsection-title">Conversion</h3>
-    <p>Conversion turns stored energy into energy you can use. An inverter turns a battery's DC into the AC your devices expect. A grill turns propane into cooking heat. A fireplace turns wood into heat and light.</p>
-    <p>Every conversion has a cost, and some cost far more than others. Making heat from a battery is the most expensive trade in the house. Propane does thermal work more efficiently, and for less money, than batteries at every price point.</p>
-    <p><strong>Save the electricity for the jobs only electricity can do.</strong></p>
+    <p>Conversion turns stored energy into usable energy. An inverter turns a battery's DC into AC. A grill turns propane into cooking heat. A fireplace turns wood into heat and light.</p>
+    <p>Making heat from a battery is the most expensive conversion in the house. Propane does heat work for less. Save electricity for the jobs only electricity can do.</p>
   </div>
 
-  <!-- 1.1.4 -->
   <div class="subsection" id="distribution">
     <div class="subsection-ref">1.1.4</div>
     <h3 class="subsection-title">Distribution</h3>
-    <p>Distribution routes the right source to the right load. Get the assignments right and the household runs through an extended outage. Get them wrong, like running a space heater off a battery or leaving comfort loads on overnight, and the system collapses faster than anyone expects.</p>
-    <p>Every load has a right source:</p>
-
+    <p>Distribution matches each load to the right source. Wrong assignments, like a space heater on a battery or comfort loads left on overnight, drain the system fast.</p>
     <table class="load-table">
       <thead><tr><th>Load</th><th>Source</th></tr></thead>
       <tbody>
-        <tr><td>Light</td><td>Dedicated batteries. A headlamp for every person and a lantern for every occupied room. Light never draws from the power station.</td></tr>
-        <tr><td>Critical devices</td><td>The power station is the electrical anchor: phones, medical devices, refrigeration and communications. Each small critical device also gets its own solar-rechargeable power bank, so it never drains the anchor.</td></tr>
+        <tr><td>Light</td><td>Dedicated batteries: a headlamp for every person and a lantern for every occupied room. Light never draws from the power station.</td></tr>
+        <tr><td>Critical devices</td><td>The power station: phones, medical devices, refrigeration and communications. Small devices also get their own solar-rechargeable power banks.</td></tr>
         <tr><td>Motor loads</td><td>The generator. Well pumps and sump pumps pull more than a battery should carry.</td></tr>
-        <tr><td>Heat &amp; cooking</td><td>Combustion, straight from the fuel: propane or wood. Heating is covered in <a href="air.html#heating">1.2 Air</a>, cooking in <a href="food.html">1.4 Food</a>.</td></tr>
-        <tr><td>Comfort loads</td><td>Last in line. TVs, gaming and decorative lighting run only when solar is producing more than the critical loads need.</td></tr>
+        <tr><td>Heat &amp; cooking</td><td>Combustion: propane or wood. See <a href="air.html#heating">1.2 Air</a> and <a href="food.html">1.4 Food</a>.</td></tr>
+        <tr><td>Comfort loads</td><td>Last. TVs and decorative lighting run only when solar produces more than the critical loads need.</td></tr>
       </tbody>
     </table>
-
-    <p>Physical distribution matters too. Know how power gets from the source to each critical device before the outage: which cord, which route, which outlet. 12-gauge cord is the minimum for sustained appliance loads.</p>
-
+    <p>Plan the physical route before an outage: which cord runs from which source to which device. Use 12-gauge cord or heavier for appliance loads.</p>
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>Never plug a generator into a household outlet or wire it to the panel without a transfer switch installed by a licensed electrician. Backfeeding the house can electrocute utility workers on the line.</p></div>
+      <div class="nwc-body"><p>Never plug a generator into a household outlet or wire it to the panel without a transfer switch installed by a licensed electrician. Backfeeding can electrocute utility workers on the line.</p></div>
     </div>
   </div>
 
-  <!-- 1.1.5 -->
   <div class="subsection" id="regeneration">
     <div class="subsection-ref">1.1.5</div>
     <h3 class="subsection-title">Regeneration</h3>
-    <p>A system that only runs down is a countdown. Regeneration is what turns it back into a system.</p>
-    <p>The sun is the one fuel that resupplies itself. Panels charge batteries in daylight. Batteries carry the load overnight. Repeat. As long as the sun comes up, the electrical system keeps running.</p>
-    <p>Generators regenerate electricity by burning fuel, so a generator's endurance is the size of its fuel supply.</p>
-    <p>Combustion has no regeneration of its own. The propane supply chain is decentralized, redundant and usually more resilient than the grid. But when the tanks hit empty, the fire goes out.</p>
-    <p><strong>This is the line between Resilient and Independent. A home that regenerates its own power is no longer counting down.</strong></p>
-    <p>The equipment that puts this doctrine into a house is in <a href="../s2/power.html#loadout">2.1.3 Power Loadout</a>, included with the EPICS Eval.</p>
+    <p>Regeneration refills the system. Solar panels recharge batteries in daylight, and the batteries carry the load overnight. As long as the sun comes up, the electrical system keeps running.</p>
+    <p>A generator's endurance is the size of its fuel supply. Propane doesn't regenerate: when the tanks are empty, heat and cooking stop.</p>
   </div>
+
+  <div class="subsection" id="emergencies">
+    <div class="subsection-ref">1.1.6</div>
+    <h3 class="subsection-title">Emergencies</h3>
+    <p>Each emergency below has a checklist in Section 3, printed and laminated with the Black Box.</p>
+    <ul class="emerg-list">
+      <li><strong>Grid outage.</strong> Everything on the grid stops at once, including the furnace blower, the well pump and the sump pump.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-1-1">3.1.1</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Extended outage.</strong> Ice storms and hurricanes can keep power off for days. Batteries and fuel decide how long the house runs.<br><span class="emerg-chk">Checklists <a href="../s3/#k3-1-2">3.1.2</a>, <a href="../s3/#k3-1-3">3.1.3</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Downed power line.</strong> A line on the ground can be live, and so can anything it touches.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-1-5">3.1.5</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Power restored.</strong> Power can come back with surges that damage electronics, and loads that start together can trip breakers.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-1-4">3.1.4</a> &nbsp;·&nbsp; With the Black Box</span></li>
+    </ul>
+  </div>
+
 </section>
 
 </main>

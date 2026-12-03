@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>1.7 Comms — EPICS Dash 1</title>
-<meta name="description" content="Communications is the information system. Situational awareness, reference knowledge and coordination: how a household keeps knowing, looking up and reaching people when the phones go down. Free to read." />
+<meta name="description" content="1.7 Comms: situational awareness, reference knowledge and coordination when the cell network and internet fail, and the comms emergencies EPICS plans for. Free to read." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+<link rel="stylesheet" href="../assets/css/site.css?v=16" />
 </head>
 <body>
 
@@ -23,9 +23,9 @@
       </div>
     </a>
     <div class="nav-sections">
-      <a href="./" class="nav-section-link active"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
-      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
-      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+      <a href="./" class="nav-section-link active" aria-current="page"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">The 8 Systems</div></a>
+      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">The Eval</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Emergency Procedures</div></a>
     </div>
     <div class="nav-actions">
       <a href="../contents.html">Contents</a>
@@ -37,10 +37,10 @@
 <!-- HEADER -->
 <header class="page-header">
   <div class="page-header-inner">
-    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; Doctrine</div>
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; The 8 Systems</div>
     <h1 class="page-title">1.7 Comms</h1>
-    <p class="page-tagline">Communications: the information system. Every decision runs on it.</p>
-    <span class="access-badge">Free to read</span>
+    <p class="page-tagline">Situational awareness, reference knowledge and coordination.</p>
+    <span class="access-badge">Free</span>
   </div>
 </header>
 
@@ -48,117 +48,88 @@
 <div class="page-contents">
   <div class="page-contents-inner">
     <span class="page-contents-label">1.7</span>
+    <a href="#overview">Overview</a>
     <a href="#awareness">1.7.1 Situational Awareness</a>
     <a href="#reference">1.7.2 Reference Knowledge</a>
     <a href="#coordination">1.7.3 Coordination</a>
+    <a href="#emergencies">1.7.4 Emergencies</a>
   </div>
 </div>
 
 <main class="doc">
 
 <section class="doc-section">
-  <div class="section-ref">1.7 · Communications</div>
+  <div class="section-ref">1.7 · Comms</div>
   <h2 class="section-title">Comms</h2>
 
-  <p class="lead">Every pilot learns the order on day one: aviate, navigate, communicate.</p>
-  <p>Fly the airplane first. Know where you are second. Talk third. Communication comes last in that order, but nothing gets coordinated without it, and nobody comes to help if nobody knows you need it.</p>
-  <p>The same is true at home. Every decision in a disruption runs on information. Do we stay or go? How do we treat this injury? Is everyone accounted for? The quality of every one of those decisions comes down to what you know, what you can look up and who you can reach.</p>
-  <p>Day to day, the smartphone handles all three. In a disruption it handles none of them reliably. Three phones in the house is not three channels. It's one channel with three screens. When the cell network goes down, every phone in the house goes down with it.</p>
-  <p>Comms has three jobs, and each one needs to work on its own:</p>
-
-  <div class="chapters">
-    <a class="chapter" href="#awareness">
-      <div class="chapter-num">1.7.1</div>
-      <div class="chapter-name">Situational Awareness</div>
-      <p>Knowing what's happening outside the house.</p>
-    </a>
-    <a class="chapter" href="#reference">
-      <div class="chapter-num">1.7.2</div>
-      <div class="chapter-name">Reference Knowledge</div>
-      <p>What you can look up with no signal.</p>
-    </a>
-    <a class="chapter" href="#coordination">
-      <div class="chapter-num">1.7.3</div>
-      <div class="chapter-name">Coordination</div>
-      <p>Reaching your people when the phones don't work.</p>
-    </a>
+  <div class="subsection" id="overview">
+    <p>In the typical South Jersey household, communications means two to four smartphones on the same carrier, cable internet, a home phone that plugs into the modem, and a TV that streams. The only radios are usually in the cars.</p>
+    <p>That's one channel with several screens. When the cell network goes down, every phone goes with it. When the power goes, the internet and the home phone go too. Comms has three jobs, and each needs a way to work on its own.</p>
   </div>
 
-  <!-- 1.7.1 -->
   <div class="subsection" id="awareness">
     <div class="subsection-ref">1.7.1</div>
     <h3 class="subsection-title">Situational Awareness</h3>
-    <p>Is the outage just your street or the whole region? Are the roads open? Is it getting better or worse? Without outside information, every decision is made blind.</p>
-    <p>Awareness doesn't vanish all at once. It drops one rung at a time as the infrastructure fails:</p>
-
+    <p>Knowing how big the outage is, whether the roads are open and whether things are getting better or worse. Awareness drops one level at a time:</p>
     <table class="load-table">
       <thead><tr><th>Condition</th><th>What still works</th></tr></thead>
       <tbody>
-        <tr><td>Grid up</td><td>Internet, TV, phone alerts. Everything.</td></tr>
-        <tr><td>Grid down, cell up</td><td>Phone data, for as long as the phone and the tower have power.</td></tr>
-        <tr><td>Grid and cell down</td><td>NOAA Weather Radio and AM/FM broadcast radio, including the radio in your car.</td></tr>
-        <tr><td>Extended outage</td><td>Satellite internet, if you have it and the power to run it.</td></tr>
+        <tr><td>Grid up</td><td>Internet, TV, phone alerts.</td></tr>
+        <tr><td>Grid down, cell up</td><td>Phone data, while the phone and the tower have power. Tower backup batteries often last only hours.</td></tr>
+        <tr><td>Grid and cell down</td><td>NOAA Weather Radio and AM/FM radio, including the car radio.</td></tr>
+        <tr><td>Extended outage</td><td>Satellite internet, with the power to run it.</td></tr>
       </tbody>
     </table>
-
-    <p>Most households are fully covered on the top rung and close to blind by the third. That gap is the whole job. Cell towers often run on batteries that last only hours, so the network can die before your phone does.</p>
-    <p><strong>A weather radio is the backbone.</strong> NOAA Weather Radio broadcasts around the clock, independent of the internet and the cell network, and it's usually the last signal standing. It carries warnings, evacuation orders and shelter-in-place notices. Local AM/FM stations fill in what NOAA doesn't: road closures, shelters, when the power is coming back. A good unit gets both, runs on batteries, and sounds an alarm on its own when a warning goes out for your county.</p>
+    <p>NOAA Weather Radio broadcasts around the clock, independent of the internet and cell network, and carries warnings, evacuation orders and shelter-in-place notices. Local AM/FM adds road closures, shelters and restoration times. A good unit receives both, runs on batteries and sounds an alarm when a warning is issued for your county.</p>
   </div>
 
-  <!-- 1.7.2 -->
   <div class="subsection" id="reference">
     <div class="subsection-ref">1.7.2</div>
     <h3 class="subsection-title">Reference Knowledge</h3>
-    <p>How much of what your household knows lives on a screen? Medication doses, first aid steps, how to shut off the gas, the way out of town. For most families, almost all of it sits behind a power cord and a cell signal. When those go, the information goes with them.</p>
-
-    <table class="load-table">
-      <thead><tr><th>Condition</th><th>What you can still read</th></tr></thead>
-      <tbody>
-        <tr><td>Connected</td><td>Anything on the internet.</td></tr>
-        <tr><td>Degraded</td><td>Saved files, downloaded maps, cached pages.</td></tr>
-        <tr><td>Offline</td><td>Whatever is stored on the device itself.</td></tr>
-        <tr><td>No power</td><td>Paper.</td></tr>
-      </tbody>
-    </table>
-
-    <p><strong>What you have in print is what you have.</strong> Paper is the only format that needs neither power nor signal. Three references belong in print:</p>
+    <p>Medication doses, first aid steps, how to shut off the gas and the routes out of town usually live on a screen. Without power and signal, paper is what's left. Keep three references in print:</p>
     <ul class="rules">
-      <li><strong>Medical.</strong> A first aid reference, kept with the kit. See <a href="health.html#everyday-care">1.5.2</a>.</li>
-      <li><strong>Your systems.</strong> How your house works and what to do when it doesn't. That's the Dash 1.</li>
-      <li><strong>Maps.</strong> A road atlas for the region, and county maps for the back roads a regional atlas leaves out. Phone GPS needs a signal or a map you downloaded ahead of time.</li>
+      <li><strong>Medical.</strong> A first aid reference, kept with the kit (<a href="health.html#everyday-care">1.5.2</a>).</li>
+      <li><strong>Your systems.</strong> How your house works and what to do when it doesn't: the Dash 1.</li>
+      <li><strong>Maps.</strong> A regional road atlas and county maps. Phone GPS needs a signal or maps downloaded in advance.</li>
     </ul>
-    <p>Reference tells you how things work. The household's own information, like contacts, meeting points and insurance papers, belongs in the NOX Box.</p>
+    <p>The household's own information, like contacts, meeting points and insurance papers, goes in the NOX Box.</p>
   </div>
 
-  <!-- 1.7.3 -->
   <div class="subsection" id="coordination">
     <div class="subsection-ref">1.7.3</div>
     <h3 class="subsection-title">Coordination</h3>
-    <p>Coordination is reaching the people who need to hear from you: your spouse, your kids, a neighbor, 911. Resilience here comes from <strong>channels that fail differently</strong>, not more devices on the same network. Build down the stack. Each step removes a dependency.</p>
-
+    <p>Reaching family, neighbors and 911 takes channels that fail for different reasons, not more devices on the same network.</p>
     <table class="load-table">
       <thead><tr><th>Channel</th><th>Depends on</th></tr></thead>
       <tbody>
         <tr><td>Cellular</td><td>Towers, the network and power. Fails when towers lose power or the network overloads.</td></tr>
-        <tr><td>Landline</td><td>A true copper line powers itself. Most home phones today run over the internet and fail with it.</td></tr>
+        <tr><td>Landline</td><td>A true copper line powers itself. A phone that plugs into a modem fails with the internet.</td></tr>
         <tr><td>Two-way radio</td><td>A battery. Limited by range and terrain.</td></tr>
-        <tr><td>Satellite</td><td>Open sky and a battery. Independent of everything on the ground.</td></tr>
+        <tr><td>Satellite</td><td>Open sky and a battery.</td></tr>
       </tbody>
     </table>
-
-    <p><strong>Text first.</strong> Calls and texts ride the same network, but texts queue up and go through when there's room. Calls just fail. Text first is a protocol, not a preference.</p>
-    <p><strong>Know what your landline really is.</strong> If it plugs into a modem, it isn't a backup.</p>
-    <p><strong>GMRS radios are the household channel.</strong> More power and range than the walkie-talkies in the toy aisle. They need an FCC license, but there's no exam and it covers your immediate family for ten years. Ham radio is a great hobby and the wrong tool here: it takes an exam and practice to use well, and it's built for talking to strangers far away. Reaching your spouse two miles away is a simpler problem.</p>
-    <p>Watch out for push-to-talk radios that run over the cell network. They look like radios, but when the phones go down, they go down too. They are not a backup.</p>
-    <p><strong>Satellite is the last rung.</strong> Many current smartphones can already send an SOS or a text by satellite. Portable satellite internet extends that to full connectivity anywhere with open sky.</p>
-    <p>Finally, the plan. Where do we meet if we can't get home? Who is the contact outside the area? What channel are the radios on? <strong>A communication plan only one person knows is not a plan. It's a single point of failure.</strong></p>
-
+    <p><strong>Text first.</strong> Texts queue and go through when the network has room. Calls fail.</p>
+    <p><strong>GMRS radios for the household.</strong> More power and range than consumer walkie-talkies. They need an FCC license, with no exam, covering immediate family for ten years. Push-to-talk radios that run over the cell network fail with it.</p>
+    <p><strong>Satellite last.</strong> Many current smartphones can send an SOS or text by satellite. Portable satellite internet gives full connectivity anywhere with open sky.</p>
+    <p>The communication plan sets where to meet if you can't get home, the out-of-area contact and the radio channel. Everyone in the house knows it.</p>
     <div class="nwc">
       <span class="nwc-label">Note</span>
-      <div class="nwc-body"><p>Every part of Comms except paper runs on power. Count the weather radio, the radios and any satellite equipment in your Power plan.</p></div>
+      <div class="nwc-body"><p>Everything in Comms except paper runs on power. Count the radios and satellite equipment in the Power plan.</p></div>
     </div>
-    <p>The equipment for this system is in <a href="../s2/comms.html#loadout">2.7.3 Comms Loadout</a>, included with the EPICS Eval.</p>
   </div>
+
+  <div class="subsection" id="emergencies">
+    <div class="subsection-ref">1.7.4</div>
+    <h3 class="subsection-title">Emergencies</h3>
+    <p>Each emergency below has a checklist in Section 3, printed and laminated with the Black Box.</p>
+    <ul class="emerg-list">
+      <li><strong>Cell network down.</strong> Every phone in the house loses calls and data at once.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-7-1">3.7.1</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Family separated.</strong> Without phones, people can't find each other unless the plan says where to go.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-7-2">3.7.2</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Severe weather warning.</strong> Tornado, hurricane or flood warnings can come with minutes to act.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-7-3">3.7.3</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Internet down.</strong> News, maps and reference material on screens are gone.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-7-4">3.7.4</a> &nbsp;·&nbsp; With the Black Box</span></li>
+    </ul>
+  </div>
+
 </section>
 
 </main>

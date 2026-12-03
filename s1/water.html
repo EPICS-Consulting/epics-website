@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>1.3 Water — EPICS Dash 1</title>
-<meta name="description" content="Water is the first system to go critical. Storage, alternate sources and transfer, purification, filtration and use discipline: how a household keeps safe water when the tap stops. Free to read." />
+<meta name="description" content="1.3 Water: storage, alternate sources, purification, filtration and use, and the water emergencies EPICS plans for. Free to read." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+<link rel="stylesheet" href="../assets/css/site.css?v=16" />
 </head>
 <body>
 
@@ -23,9 +23,9 @@
       </div>
     </a>
     <div class="nav-sections">
-      <a href="./" class="nav-section-link active"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
-      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
-      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+      <a href="./" class="nav-section-link active" aria-current="page"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">The 8 Systems</div></a>
+      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">The Eval</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Emergency Procedures</div></a>
     </div>
     <div class="nav-actions">
       <a href="../contents.html">Contents</a>
@@ -37,10 +37,10 @@
 <!-- HEADER -->
 <header class="page-header">
   <div class="page-header-inner">
-    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; Doctrine</div>
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; The 8 Systems</div>
     <h1 class="page-title">1.3 Water</h1>
-    <p class="page-tagline">The first system to go critical. You can dim the lights. You cannot dim your kidneys.</p>
-    <span class="access-badge">Free to read</span>
+    <p class="page-tagline">Storage, alternate sources, purification, filtration and use.</p>
+    <span class="access-badge">Free</span>
   </div>
 </header>
 
@@ -48,11 +48,13 @@
 <div class="page-contents">
   <div class="page-contents-inner">
     <span class="page-contents-label">1.3</span>
+    <a href="#overview">Overview</a>
     <a href="#storage">1.3.1 Storage</a>
-    <a href="#sources">1.3.2 Sources &amp; Transfer</a>
+    <a href="#sources">1.3.2 Alternate Sources &amp; Transfer</a>
     <a href="#purification">1.3.3 Purification</a>
     <a href="#filtration">1.3.4 Filtration</a>
     <a href="#use-discipline">1.3.5 Use Discipline</a>
+    <a href="#emergencies">1.3.6 Emergencies</a>
   </div>
 </div>
 
@@ -62,139 +64,102 @@
   <div class="section-ref">1.3 · Water</div>
   <h2 class="section-title">Water</h2>
 
-  <p class="lead">Water is the first system to go critical.</p>
-  <p>Most suburban households have weeks of food in the house and less than a day of water. Water infrastructure is centralized and invisible, so when it fails, it fails all at once. Pumping stations need electricity. Mains break. Storms trigger boil notices. And if you are on a well, water is a power problem: no power, no pump, no water.</p>
-  <p>The math is unforgiving. FEMA's floor is one gallon per person per day. A realistic household baseline, with cooking and basic hygiene, is 2.5 gallons. Pets add about a gallon each. A family of four with a dog goes through about 11 gallons a day, more than 150 gallons in two weeks.</p>
-  <p>Every household water system has to answer three questions:</p>
-  <ul class="rules">
-    <li><strong>How much water do we have right now?</strong> Storage.</li>
-    <li><strong>Where does more come from when it runs out?</strong> Alternate sources and transfer.</li>
-    <li><strong>How do we make it safe?</strong> Purification, then filtration.</li>
-  </ul>
-  <p>A household that can't answer all three is not resilient. It is on a countdown.</p>
-
-  <div class="chapters">
-    <a class="chapter" href="#storage">
-      <div class="chapter-num">1.3.1</div>
-      <div class="chapter-name">Storage</div>
-      <p>Sets the floor. Buys time for everything else.</p>
-    </a>
-    <a class="chapter" href="#sources">
-      <div class="chapter-num">1.3.2</div>
-      <div class="chapter-name">Sources &amp; Transfer</div>
-      <p>Removes the ceiling. Storage runs out. Sources don't have to.</p>
-    </a>
-    <a class="chapter" href="#purification">
-      <div class="chapter-num">1.3.3</div>
-      <div class="chapter-name">Purification</div>
-      <p>Kills what makes you sick.</p>
-    </a>
-    <a class="chapter" href="#filtration">
-      <div class="chapter-num">1.3.4</div>
-      <div class="chapter-name">Filtration</div>
-      <p>Removes what purification leaves behind.</p>
-    </a>
-    <a class="chapter" href="#use-discipline">
-      <div class="chapter-num">1.3.5</div>
-      <div class="chapter-name">Use Discipline</div>
-      <p>Multiplies everything else. Costs nothing.</p>
-    </a>
+  <div class="subsection" id="overview">
+    <p>Most South Jersey houses get water from a municipal or private water company, pushed to the tap by pumping stations that run on electricity. Toward the Pinelands and the farm towns, many houses are on private wells, where the pump runs on the house's own power: no power, no water.</p>
+    <p>FEMA's minimum is one gallon per person per day. With cooking and basic hygiene, plan on 2.5 gallons per person and about one per pet. A family of four with a dog uses about 11 gallons a day, more than 150 gallons in two weeks.</p>
   </div>
 
-  <!-- 1.3.1 -->
   <div class="subsection" id="storage">
     <div class="subsection-ref">1.3.1</div>
     <h3 class="subsection-title">Storage</h3>
-    <p>Storage sets the floor. Before you can find, move or treat new water, you need time: time to assess, to find a source, or to let the problem resolve. Most disruptions do resolve. Stored water buys that time.</p>
-    <p>Use food-grade containers only. The ideal portable container holds 5 to 7 gallons: big enough to matter, light enough for one person to carry. Get one with a spigot. Water you can pour without lifting gets rotated. Water that takes a wrestling match does not. If you have the space, a 55-gallon tank in the basement raises the floor fast.</p>
-    <p>Properly treated water keeps for five years. The advice to refresh it every six months exists because most people store it wrong. Fill from the tap, add a measured dose of a dedicated water preserver, seal it, and label it with the date.</p>
-    <p>You already own more water than you think. A typical water heater holds 40 to 50 gallons, drained from the valve at the bottom. And if you get any warning, a bathtub bladder turns a tub into about 65 gallons of sealed storage in minutes. Filling it is the most valuable thing you can do in the first ten minutes.</p>
-
+    <p>Stored water buys time to find a source or for the problem to resolve. Most disruptions do resolve.</p>
+    <p>Use food-grade containers. The best portable size is 5 to 7 gallons with a spigot: one person can carry it, and it gets used and rotated. A 55-gallon tank adds a lot of storage where there is space for it.</p>
+    <p>Properly treated water keeps for five years. Fill from the tap, add a measured dose of water preserver, seal, and label with the date.</p>
+    <p>A typical water heater holds 40 to 50 gallons, drained from the valve at the bottom. With any warning, a bathtub bladder turns a tub into about 65 gallons of sealed storage in minutes.</p>
     <div class="nwc nwc-caution">
       <span class="nwc-label">Caution</span>
-      <div class="nwc-body"><p>A full 55-gallon tank weighs more than 450 pounds. Put it on a concrete slab. Never on an upper floor without an engineer's assessment.</p></div>
+      <div class="nwc-body"><p>A full 55-gallon tank weighs more than 450 pounds. Put it on a concrete slab, never on an upper floor without an engineer's assessment.</p></div>
     </div>
     <div class="nwc nwc-caution">
       <span class="nwc-label">Caution</span>
-      <div class="nwc-body"><p>Before draining a water heater, turn off its power or gas and close the cold-water inlet. A heater running on an empty tank can burn out, and an open inlet can pull in contaminated water from the mains.</p></div>
+      <div class="nwc-body"><p>Before draining a water heater, turn off its power or gas and close the cold-water inlet. A heater running empty can burn out, and an open inlet can pull in contaminated water from the main.</p></div>
     </div>
     <div class="nwc">
       <span class="nwc-label">Note</span>
-      <div class="nwc-body"><p>Household bleach is not a storage preserver. It loses strength within months and is often scented. Use it for purification, not for long-term storage.</p></div>
+      <div class="nwc-body"><p>Household bleach is not a storage preserver. It loses strength within months and is often scented. Use it for purification only.</p></div>
     </div>
   </div>
 
-  <!-- 1.3.2 -->
   <div class="subsection" id="sources">
     <div class="subsection-ref">1.3.2</div>
     <h3 class="subsection-title">Alternate Sources &amp; Transfer</h3>
-    <p>Storage removes the immediate problem. Alternate sources remove the ceiling. When stored water runs out, endurance doesn't have to end. You stop living on what you stored and start living on what you can reach, move and treat.</p>
-    <p>The suburban jungle has water everywhere. Most people never notice because they have never needed to. In order, safest first:</p>
-
+    <p>When stored water runs out, the household lives on water it can reach, move and treat. Safest first:</p>
     <table class="load-table">
-      <thead><tr><th>Source</th><th>Why it matters</th></tr></thead>
+      <thead><tr><th>Source</th><th>Notes</th></tr></thead>
       <tbody>
-        <tr><td>Nearby pressure</td><td>Water systems fail in sections, not all at once. A school, a firehouse or a neighbor two blocks over may still have pressure when you don't. The most reliable and most overlooked source.</td></tr>
-        <tr><td>Water heater</td><td>Already in the house. 40 to 50 gallons, no sourcing required.</td></tr>
-        <tr><td>Pools &amp; spas</td><td>10,000 to 20,000 gallons in a typical backyard pool. Not drinkable as is. Needs full treatment.</td></tr>
-        <tr><td>Rainwater</td><td>Your roof is a collection surface. Even light rain off a gutter adds up. Always treat it.</td></tr>
-        <tr><td>Surface water</td><td>Streams and ponds. Available, and the highest risk. Your contingency, not your plan.</td></tr>
+        <tr><td>Nearby pressure</td><td>Water systems fail in sections. A school, a firehouse or a neighbor a few blocks away may still have pressure.</td></tr>
+        <tr><td>Pools &amp; spas</td><td>10,000 to 20,000 gallons in a typical backyard pool. Needs full treatment.</td></tr>
+        <tr><td>Rainwater</td><td>Collected from gutters. Always treat it.</td></tr>
+        <tr><td>Surface water</td><td>Streams and ponds. Highest risk. Last resort.</td></tr>
       </tbody>
     </table>
-
-    <p>Finding water is half the job. Moving it is the other half. Transfer is water logistics: the containers, pumps and handling that get water from the source into your treatment chain.</p>
-    <p><strong>Contamination moves in one direction only.</strong> Untreated water and clean water never share a container, a funnel or a surface. Keep dedicated dirty containers and dedicated clean containers, and color-code them. Under stress, color is faster than reading a label.</p>
-
+    <p>Transfer is the containers, pumps and handling that move water from the source to treatment. Untreated and clean water never share a container, a funnel or a surface. Keep separate dirty and clean containers and color-code them.</p>
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>Contaminated water looks and smells exactly like safe water. One cross-contamination event can compromise the entire clean supply and make the household sick at the moment medical care is hardest to get.</p></div>
+      <div class="nwc-body"><p>Contaminated water looks and smells like safe water. One cross-contamination can spoil the entire clean supply.</p></div>
     </div>
   </div>
 
-  <!-- 1.3.3 -->
   <div class="subsection" id="purification">
     <div class="subsection-ref">1.3.3</div>
     <h3 class="subsection-title">Purification</h3>
-    <p>Purification is what turns a source into a supply. Almost every alternate source carries bacteria, viruses or parasites. Purification kills them. It is not optional, and it doesn't depend on how much water you have stored.</p>
-    <p><strong>Chemical purification is the primary method.</strong> No power, no moving parts, works at any scale. Plain, unscented bleach works, but most bleach on the shelf is scented or has additives that make it unsafe for water. Purification tablets remove the guesswork: one tablet, one measured amount of water, no label-reading under stress. Keep both. Use the tablets first.</p>
-    <p><strong>Boiling is the backup.</strong> A rolling boil for one minute kills bacteria, viruses and parasites. It does nothing for sediment or chemicals, and it burns fuel you may need for something else.</p>
-
+    <p>Almost every alternate source carries bacteria, viruses or parasites. Purification kills them.</p>
+    <p><strong>Chemical purification first.</strong> No power, no moving parts. Purification tablets need no measuring: one tablet per measured amount of water. Plain, unscented bleach also works, but most bleach on the shelf is scented or has additives. Keep both and use the tablets first.</p>
+    <p><strong>Boiling second.</strong> A rolling boil for one minute kills bacteria, viruses and parasites. It does nothing for sediment or chemicals, and it uses fuel.</p>
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>If you are not sure water is safe, treat it. Giardia, cryptosporidium and common bacteria cause severe illness, and illness speeds up dehydration.</p></div>
+      <div class="nwc-body"><p>If you aren't sure water is safe, treat it. Giardia, cryptosporidium and common bacteria cause severe illness, and illness speeds up dehydration.</p></div>
     </div>
   </div>
 
-  <!-- 1.3.4 -->
   <div class="subsection" id="filtration">
     <div class="subsection-ref">1.3.4</div>
     <h3 class="subsection-title">Filtration</h3>
-    <p>Purification makes water safe. Filtration makes it livable. They are not the same thing.</p>
-    <p>Chemicals and boiling kill what makes you sick. They don't remove sediment, chlorine taste, heavy metals or chemical contaminants. Purified water is safe to drink. Purified and filtered water is safe to live on, for as long as the situation lasts.</p>
-    <p>The right household design is a gravity filter. No electricity, no water pressure, no moving parts. Pour treated water in the top and gravity does the rest. That isn't a compromise. It is the right design for a system that has to work without infrastructure. Look for NSF/ANSI certification and independent lab testing.</p>
-    <p>The full chain runs one way: <strong>source, purify, filter, drink.</strong></p>
-
+    <p>Purification makes water safe. Filtration removes what purification doesn't: sediment, chlorine taste, heavy metals and chemical contaminants.</p>
+    <p>A gravity filter needs no electricity or water pressure. Pour treated water in the top, and it filters through. Look for NSF/ANSI certification and independent lab testing.</p>
+    <p>The order is source, purify, filter, drink.</p>
     <div class="nwc nwc-caution">
       <span class="nwc-label">Caution</span>
-      <div class="nwc-body"><p>Filter elements have a rated life. An expired element doesn't fail loudly. It keeps passing water that may no longer be treated. Track usage and replace on schedule.</p></div>
+      <div class="nwc-body"><p>Filter elements have a rated life. An expired element keeps passing water that may no longer be treated. Track use and replace on schedule.</p></div>
     </div>
   </div>
 
-  <!-- 1.3.5 -->
   <div class="subsection" id="use-discipline">
     <div class="subsection-ref">1.3.5</div>
     <h3 class="subsection-title">Use Discipline</h3>
-    <p>Conservation is a force multiplier. Cut use by a quarter and the water lasts a third longer. Cut it in half and it lasts twice as long. It costs nothing and needs no equipment, only knowing where the water goes.</p>
-    <p>When water is short, it goes out in this order:</p>
+    <p>Cut use by a quarter and the water lasts a third longer. Cut it in half and it lasts twice as long. When water is short, it goes out in this order:</p>
     <ul class="rules">
-      <li><strong>Drinking.</strong> First, and not negotiable.</li>
-      <li><strong>Cooking.</strong> Shift the menu toward food that needs little or no water.</li>
-      <li><strong>Hygiene.</strong> Wipes and basins instead of running water. Not optional: illness multiplies every other problem.</li>
+      <li><strong>Drinking.</strong> First.</li>
+      <li><strong>Cooking.</strong> Shift to food that needs little or no water.</li>
+      <li><strong>Hygiene.</strong> Wipes and basins instead of running water.</li>
       <li><strong>Sanitation.</strong> Last. One flush uses 1.6 gallons, more than a person drinks in a day. See <a href="sanitation.html#greywater">1.8 Sanitation</a>.</li>
     </ul>
-    <p>Dehydration degrades judgment before it degrades the body. You will make worse decisions before you feel sick.</p>
-    <p>The equipment for this system is in <a href="../s2/water.html#loadout">2.3.3 Water Loadout</a>, included with the EPICS Eval.</p>
+    <p>Dehydration affects judgment before the body feels it.</p>
   </div>
+
+  <div class="subsection" id="emergencies">
+    <div class="subsection-ref">1.3.6</div>
+    <h3 class="subsection-title">Emergencies</h3>
+    <p>Each emergency below has a checklist in Section 3, printed and laminated with the Black Box.</p>
+    <ul class="emerg-list">
+      <li><strong>Loss of water supply.</strong> A main break, a pumping station without power or a failed well pump leaves the house on stored water.<br><span class="emerg-chk">Checklists <a href="../s3/#k3-3-1">3.3.1</a>, <a href="../s3/#k3-3-5">3.3.5</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Boil water notice.</strong> Tap water is unsafe to drink until the utility lifts the notice, sometimes for days.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-3-2">3.3.2</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Do-not-drink notice.</strong> Contamination boiling won't fix. Tap water can't be used for drinking or cooking at all.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-3-3">3.3.3</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Burst pipe or indoor flooding.</strong> Water damage spreads by the minute until the main is shut off.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-3-4">3.3.4</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Well pump failure.</strong> On a well, an outage or a failed pump stops all water in the house.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-3-6">3.3.6</a> &nbsp;·&nbsp; With the Black Box</span></li>
+    </ul>
+  </div>
+
 </section>
 
 </main>

@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>1.2 Air — EPICS Dash 1</title>
-<meta name="description" content="Air is the system you breathe. Heating, cooling, ventilation and air quality: how a household keeps a safe indoor environment when the power and the HVAC are gone. Free to read." />
+<meta name="description" content="1.2 Air: heating, cooling, ventilation and air quality without the grid, and the air emergencies EPICS plans for. Free to read." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+<link rel="stylesheet" href="../assets/css/site.css?v=16" />
 </head>
 <body>
 
@@ -23,9 +23,9 @@
       </div>
     </a>
     <div class="nav-sections">
-      <a href="./" class="nav-section-link active"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
-      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
-      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+      <a href="./" class="nav-section-link active" aria-current="page"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">The 8 Systems</div></a>
+      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">The Eval</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Emergency Procedures</div></a>
     </div>
     <div class="nav-actions">
       <a href="../contents.html">Contents</a>
@@ -37,10 +37,10 @@
 <!-- HEADER -->
 <header class="page-header">
   <div class="page-header-inner">
-    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; Doctrine</div>
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; The 8 Systems</div>
     <h1 class="page-title">1.2 Air</h1>
-    <p class="page-tagline">The environment inside the house. Easy to ignore until it quits.</p>
-    <span class="access-badge">Free to read</span>
+    <p class="page-tagline">Heating, cooling, ventilation and air quality.</p>
+    <span class="access-badge">Free</span>
   </div>
 </header>
 
@@ -48,10 +48,12 @@
 <div class="page-contents">
   <div class="page-contents-inner">
     <span class="page-contents-label">1.2</span>
+    <a href="#overview">Overview</a>
     <a href="#heating">1.2.1 Heating</a>
     <a href="#cooling">1.2.2 Cooling</a>
     <a href="#ventilation">1.2.3 Ventilation</a>
     <a href="#air-quality">1.2.4 Air Quality</a>
+    <a href="#emergencies">1.2.5 Emergencies</a>
   </div>
 </div>
 
@@ -61,91 +63,70 @@
   <div class="section-ref">1.2 · Air</div>
   <h2 class="section-title">Air</h2>
 
-  <p class="lead">Every aircraft has an environmental control system. Nobody thinks about it until it quits. Then it is the only thing anybody thinks about.</p>
-  <p>Your house has one too. The furnace, the air conditioner, the fans, the filters and the detectors keep the air inside at a safe temperature and safe to breathe. Almost all of it runs on electricity. When the power goes out, the house starts drifting toward the temperature outside, and the air stops moving.</p>
-  <p>A safe indoor temperature is part of the 14-day standard. A house can have plenty of water and food and still be unlivable by day three of a January ice storm or a July heat wave.</p>
-  <p>Air has four jobs:</p>
-
-  <div class="chapters">
-    <a class="chapter" href="#heating">
-      <div class="chapter-num">1.2.1</div>
-      <div class="chapter-name">Heating</div>
-      <p>Keep the people warm when the furnace stops.</p>
-    </a>
-    <a class="chapter" href="#cooling">
-      <div class="chapter-num">1.2.2</div>
-      <div class="chapter-name">Cooling</div>
-      <p>Keep the heat out when the air conditioning stops.</p>
-    </a>
-    <a class="chapter" href="#ventilation">
-      <div class="chapter-num">1.2.3</div>
-      <div class="chapter-name">Ventilation</div>
-      <p>Move air in and out on purpose.</p>
-    </a>
-    <a class="chapter" href="#air-quality">
-      <div class="chapter-num">1.2.4</div>
-      <div class="chapter-name">Air Quality</div>
-      <p>Keep smoke and carbon monoxide out of the lungs.</p>
-    </a>
+  <div class="subsection" id="overview">
+    <p>Most South Jersey houses heat with a gas forced-air furnace and cool with central air. Some use oil, a heat pump or electric baseboard. Nearly all of it needs electricity: the furnace blower and igniter, the air conditioner, every fan. Without power, the house drifts toward the outside temperature and the air stops moving.</p>
+    <p>The HVAC filter is usually the only thing cleaning the air, and plug-in CO detectors are often the only thing monitoring it. Both stop in an outage.</p>
   </div>
 
-  <!-- 1.2.1 -->
   <div class="subsection" id="heating">
     <div class="subsection-ref">1.2.1</div>
     <h3 class="subsection-title">Heating</h3>
-    <p>Most furnaces need electricity, even the ones that burn gas. The blower, the igniter and the controls all run on power. When the grid goes down in winter, the gas is still there. The heat is not.</p>
-    <p>So winter heat follows the rule from 1.1.4: <strong>heat comes from combustion, not batteries.</strong> A fireplace, a wood stove or an indoor-rated propane heater makes heat without the grid. A power station does not. It runs out in hours trying.</p>
-    <p><strong>Shrink the house.</strong> You cannot heat the whole house without the furnace, so don't try. Pick one room, ideally interior, with the fewest windows and the heat source in it. Close off the rest. Hang blankets over doors and windows. Everyone sleeps there.</p>
-    <p><strong>Heat the people, not the house.</strong> Layers, hats, wool socks and sleeping bags rated for cold keep a body warm in a cold room, with no fuel at all.</p>
-    <p>Heat also protects other systems. A house that drops below freezing splits pipes, and a split pipe takes out the water system and floods the house when the water comes back on.</p>
-
+    <p>A gas furnace still needs electricity for its blower, igniter and controls. In a winter outage the gas is there and the heat isn't.</p>
+    <p>Heat comes from combustion, not batteries (<a href="power.html#distribution">1.1.4</a>): a fireplace, a wood stove or an indoor-rated propane heater. A power station runs out in hours.</p>
+    <p><strong>Heat one room.</strong> Pick an interior room with few windows and the heat source in it. Close off the rest of the house, hang blankets over doors and windows, and sleep there.</p>
+    <p><strong>Dress for the cold.</strong> Layers, hats, wool socks and cold-rated sleeping bags keep people warm in a cold room with no fuel.</p>
+    <p>A house that drops below freezing splits pipes. That takes out the water system and floods the house when the water comes back on.</p>
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>Never heat the house with a grill, a camp stove, a gas oven or a generator. They fill a closed room with carbon monoxide. Use only heaters rated for indoor use, crack a window, and keep a working battery-powered CO detector in the room.</p></div>
+      <div class="nwc-body"><p>Never heat the house with a grill, a camp stove, a gas oven or a generator. Use only heaters rated for indoor use, crack a window, and keep a battery-powered CO detector in the room.</p></div>
     </div>
   </div>
 
-  <!-- 1.2.2 -->
   <div class="subsection" id="cooling">
     <div class="subsection-ref">1.2.2</div>
     <h3 class="subsection-title">Cooling</h3>
-    <p>Cooling is harder than heating. You can burn something to make heat. You cannot burn something to make cold. Without power, there is no making cold air, only keeping heat out and getting it off the body.</p>
-    <p>It is also more dangerous than people think. Heat kills more Americans than any other kind of weather, and it does it quietly, indoors, to the very young, the very old and the sick.</p>
-    <p><strong>Keep the heat out.</strong> Close the blinds and the windows on the sunny side during the day. Open the house up at night when the outside air is cooler. Move the household to the lowest floor. Heat rises, and the basement is the coolest room in the house.</p>
-    <p><strong>Cool the people, not the house.</strong> Water inside and out: drink it, and use wet cloths and cool showers. A fan helps until the air itself gets too hot. Once it reaches the high 90s, a fan alone won't prevent heat illness.</p>
-    <p>A power station can run a fan for days. It can run an air conditioner for hours at best. Save the stored power for fans and for the people who need it most.</p>
-
+    <p>Without power there is no way to make cold air, only to keep heat out and get it off the body. Heat kills more Americans than any other weather, mostly indoors, and mostly the very young, the very old and the sick.</p>
+    <p><strong>Keep heat out.</strong> Close the blinds and windows on the sunny side during the day. Open up at night when it's cooler outside. Move to the lowest floor.</p>
+    <p><strong>Cool the people.</strong> Drink water. Use wet cloths and cool showers. A fan helps until the air reaches the high 90s. Above that, a fan won't prevent heat illness.</p>
+    <p>A power station can run a fan for days and an air conditioner for hours at best.</p>
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>Confusion, a very high body temperature or passing out in the heat is heat stroke, a medical emergency. Call 911 and cool the person immediately.</p></div>
+      <div class="nwc-body"><p>Confusion, a very high body temperature or passing out in the heat is heat stroke. Call 911 and cool the person immediately.</p></div>
     </div>
   </div>
 
-  <!-- 1.2.3 -->
   <div class="subsection" id="ventilation">
     <div class="subsection-ref">1.2.3</div>
     <h3 class="subsection-title">Ventilation</h3>
-    <p>Ventilation is the decision to let outside air in, or keep it out. Normally the HVAC makes that decision for you. Without power, you make it.</p>
-    <p>Anything that burns fuel needs fresh air. So do people. A house shut tight for days builds up moisture, odors and carbon dioxide. Windows fog, walls sweat and mold follows.</p>
-    <p>The rule is simple: <strong>open up when the outside air is clean, close up when it isn't.</strong> Smoke, a chemical release or a shelter-in-place order means windows shut, fans off and fresh-air intakes closed. Clean air outside means cross-ventilate: open windows on opposite sides of the house and let the air move through.</p>
-    <p>Know how to close up your house before you need to. Which windows, which vents, which switch turns off the system that pulls in outside air.</p>
+    <p>Without power, you decide when outside air comes in. People and anything that burns fuel need fresh air. A house shut tight for days builds up moisture, carbon dioxide and mold.</p>
+    <p>Open up when the outside air is clean. Close up when it isn't: smoke, a chemical release or a shelter-in-place order means windows shut, fans off and fresh-air intakes closed. When the air is clean, open windows on opposite sides of the house.</p>
+    <p>Know in advance which windows, vents and switches close the house.</p>
   </div>
 
-  <!-- 1.2.4 -->
   <div class="subsection" id="air-quality">
     <div class="subsection-ref">1.2.4</div>
     <h3 class="subsection-title">Air Quality</h3>
-    <p>In June 2023, smoke from wildfires in Canada turned the sky over New Jersey orange. Air quality is no longer someone else's problem.</p>
-    <p><strong>Smoke.</strong> Set up one clean room, the same way you would for heat: one room, windows and doors closed, an air purifier running inside it. A HEPA purifier sized for the room, or a box fan with a MERV 13 filter strapped to it, pulls smoke out of the air. A purifier draws little power, so a power station can run one for days. N95 masks protect anyone who has to go outside.</p>
-    <p><strong>Filtration.</strong> If the HVAC is running, upgrade its filter to MERV 13 or the highest rating the system can handle. Change it more often when the air is bad.</p>
-    <p><strong>Carbon monoxide.</strong> CO has no color, no smell and no warning. It is the hazard that grows during an outage, because that is when people start running generators, heaters and grills. Put a CO detector on every level of the house and outside every sleeping area. They need to run on batteries or have a battery backup. A plug-in detector dies with the grid, exactly when you need it most.</p>
-
+    <p><strong>Smoke.</strong> Wildfire smoke reached New Jersey in June 2023. Set up one clean room: windows and doors closed, and a HEPA purifier sized for the room (or a box fan with a MERV 13 filter) running inside. A purifier draws little power, so a power station can run one for days. N95 masks for anyone who goes outside.</p>
+    <p><strong>Filtration.</strong> With the HVAC running, use a MERV 13 filter or the highest rating the system accepts. Change it more often when the air is bad.</p>
+    <p><strong>Carbon monoxide.</strong> CO has no color or smell, and the risk rises in an outage, when generators, heaters and grills come out. Put a CO detector with battery power or battery backup on every level and outside every sleeping area.</p>
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>Headache, dizziness, nausea or confusion in more than one person at once can mean carbon monoxide. Get everyone out into fresh air and call 911. Do not go back in until responders clear the house.</p></div>
+      <div class="nwc-body"><p>Headache, dizziness, nausea or confusion in more than one person at once can mean carbon monoxide. Get everyone into fresh air and call 911. Don't go back in until responders clear the house.</p></div>
     </div>
-    <p>The equipment for this system is in <a href="../s2/air.html#loadout">2.2.3 Air Loadout</a>, included with the EPICS Eval.</p>
   </div>
+
+  <div class="subsection" id="emergencies">
+    <div class="subsection-ref">1.2.5</div>
+    <h3 class="subsection-title">Emergencies</h3>
+    <p>Each emergency below has a checklist in Section 3, printed and laminated with the Black Box.</p>
+    <ul class="emerg-list">
+      <li><strong>Carbon monoxide alarm.</strong> CO from a generator, heater or grill can kill in minutes.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-2-1">3.2.1</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>No heat in winter.</strong> Without the furnace, the house cools by the hour and pipes can freeze.<br><span class="emerg-chk">Checklists <a href="../s3/#k3-2-2">3.2.2</a>, <a href="../s3/#k3-2-3">3.2.3</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Heat wave without AC.</strong> Upper floors become unsafe first. The very young, the very old and the sick are most at risk.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-2-4">3.2.4</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Smoke or poor air quality.</strong> Wildfire smoke or a chemical release makes outside air unsafe to bring in.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-2-5">3.2.5</a> &nbsp;·&nbsp; With the Black Box</span></li>
+    </ul>
+  </div>
+
 </section>
 
 </main>

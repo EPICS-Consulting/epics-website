@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>1.6 Security — EPICS Dash 1</title>
-<meta name="description" content="Security works in layers, from the outside in: community, perimeter, doors, windows, the alarm system and the household plan. Defense in depth for a suburban home. Free to read." />
+<meta name="description" content="1.6 Security: community, perimeter, doors, windows, alarm system and household, and the security emergencies EPICS plans for. Free to read." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+<link rel="stylesheet" href="../assets/css/site.css?v=16" />
 </head>
 <body>
 
@@ -23,9 +23,9 @@
       </div>
     </a>
     <div class="nav-sections">
-      <a href="./" class="nav-section-link active"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
-      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
-      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+      <a href="./" class="nav-section-link active" aria-current="page"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">The 8 Systems</div></a>
+      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">The Eval</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Emergency Procedures</div></a>
     </div>
     <div class="nav-actions">
       <a href="../contents.html">Contents</a>
@@ -37,10 +37,10 @@
 <!-- HEADER -->
 <header class="page-header">
   <div class="page-header-inner">
-    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; Doctrine</div>
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; The 8 Systems</div>
     <h1 class="page-title">1.6 Security</h1>
-    <p class="page-tagline">Layers, from the outside in. Each one takes load off the next.</p>
-    <span class="access-badge">Free to read</span>
+    <p class="page-tagline">Layers from the outside in: community, perimeter, doors, windows, alarm and household.</p>
+    <span class="access-badge">Free</span>
   </div>
 </header>
 
@@ -48,12 +48,14 @@
 <div class="page-contents">
   <div class="page-contents-inner">
     <span class="page-contents-label">1.6</span>
+    <a href="#overview">Overview</a>
     <a href="#community">1.6.1 Community</a>
     <a href="#perimeter">1.6.2 Perimeter</a>
     <a href="#doors">1.6.3 Doors</a>
     <a href="#windows">1.6.4 Windows</a>
     <a href="#alarm">1.6.5 Alarm System</a>
     <a href="#household">1.6.6 Household</a>
+    <a href="#emergencies">1.6.7 Emergencies</a>
   </div>
 </div>
 
@@ -63,125 +65,88 @@
   <div class="section-ref">1.6 · Security</div>
   <h2 class="section-title">Security</h2>
 
-  <p class="lead">Security works in layers, from the outside in.</p>
-  <p>The military calls it defense in depth. No single layer has to be perfect, because every layer takes load off the one behind it. A household with strong outer layers rarely needs the inner ones.</p>
-  <p>Most break-ins in the suburbs are opportunistic. The person on the other side of the door is making a calculation about effort and exposure, and moves on to an easier house. Everything on this page is about changing that calculation before anyone reaches the door.</p>
-  <p>Security also depends on Power. Cameras, the alarm panel and the motion lights all go dark in the same outage that makes people nervous. Plan for that.</p>
-
-  <div class="chapters">
-    <a class="chapter" href="#community">
-      <div class="chapter-num">1.6.1</div>
-      <div class="chapter-name">Community</div>
-      <p>The first layer, and it costs nothing.</p>
-    </a>
-    <a class="chapter" href="#perimeter">
-      <div class="chapter-num">1.6.2</div>
-      <div class="chapter-name">Perimeter</div>
-      <p>Define, deter, detect, document.</p>
-    </a>
-    <a class="chapter" href="#doors">
-      <div class="chapter-num">1.6.3</div>
-      <div class="chapter-name">Doors</div>
-      <p>The lock is rarely the weak point. The frame is.</p>
-    </a>
-    <a class="chapter" href="#windows">
-      <div class="chapter-num">1.6.4</div>
-      <div class="chapter-name">Windows</div>
-      <p>The second way in.</p>
-    </a>
-    <a class="chapter" href="#alarm">
-      <div class="chapter-num">1.6.5</div>
-      <div class="chapter-name">Alarm System</div>
-      <p>Ties every layer into one network.</p>
-    </a>
-    <a class="chapter" href="#household">
-      <div class="chapter-num">1.6.6</div>
-      <div class="chapter-name">Household</div>
-      <p>The plan, if every outer layer is tested.</p>
-    </a>
+  <div class="subsection" id="overview">
+    <p>The typical South Jersey house has a front door with a deadbolt in a builder-grade frame, an attached garage with a door into the kitchen, a sliding glass door onto the deck, a dozen ground-floor windows, and maybe a video doorbell. Most of those were built for convenience, not resistance.</p>
+    <p>Security works in layers, from the outside in, and each layer takes load off the one behind it. Most suburban break-ins are opportunistic: a strong outer layer sends people to an easier house. Cameras, the alarm and the lights depend on Power and Comms, and they go dark in an outage.</p>
   </div>
 
-  <!-- 1.6.1 -->
   <div class="subsection" id="community">
     <div class="subsection-ref">1.6.1</div>
     <h3 class="subsection-title">Community</h3>
-    <p>The most effective security asset a suburban household can have is neighbors who know each other.</p>
-    <p>That isn't a soft claim. A block where people recognize an unfamiliar car, share what they see and watch each other's houses is a harder target than a block of strangers. Opportunists go where nobody is paying attention.</p>
-    <p>Community also brings what no hardware can: judgment. A camera records. A neighbor notices the camera is gone. An alarm calls a monitoring center. A neighbor is already outside asking questions. Equipment reports events after they start. People who know each other stop them.</p>
-    <p>It goes beyond crime. In an outage, the neighbor with a generator is a resource. In a medical emergency, the neighbor with training is a responder. After a storm, the neighbor with a chainsaw is the difference between a blocked road and a clear one.</p>
-    <p><strong>Community is the only security layer that gets stronger the more you use it.</strong></p>
+    <p>Neighbors who know each other are the most effective security a suburban household has. They recognize an unfamiliar car, share what they see and watch each other's houses. Equipment records events. Neighbors notice and act.</p>
+    <p>In an outage, the neighbor with a generator is a resource. In a medical emergency, the neighbor with training is a responder. After a storm, the neighbor with a chainsaw clears the road.</p>
   </div>
 
-  <!-- 1.6.2 -->
   <div class="subsection" id="perimeter">
     <div class="subsection-ref">1.6.2</div>
     <h3 class="subsection-title">Perimeter</h3>
-    <p>The property layer works in sequence: <strong>define, deter, detect, document.</strong> Each step multiplies the one after it.</p>
-    <p><strong>Define.</strong> A fence marks the boundary, and anyone inside it made a choice. More useful, it channels movement toward entry points you can light and watch. A fence isn't a wall. It's a funnel. Where you can't fence, thorny plantings under ground-floor windows do the same job and blend into the yard.</p>
-    <p><strong>Deter.</strong> Signs, visible cameras and a barking dog all say this house has been thought about. Burglars consistently rank a loud dog, of any size, among the things that send them elsewhere.</p>
-    <p><strong>Detect.</strong> Motion-activated lighting on every approach, with no dark corridors between fixtures. People get used to a light that's always on. A light that snaps on is an event.</p>
-    <p><strong>Document.</strong> Cameras on every entry point. Coverage matters more than resolution: a blind spot on one side cancels out cameras on the other three. The camera sees no matter what. Recording, alerts and remote viewing need power and internet.</p>
-
+    <p>The property layer works in sequence: define, deter, detect, document.</p>
+    <p><strong>Define.</strong> A fence marks the boundary and channels movement toward entry points you can light and watch. Thorny plantings under ground-floor windows do the same where you can't fence.</p>
+    <p><strong>Deter.</strong> Signs, visible cameras and a barking dog of any size send most opportunists elsewhere.</p>
+    <p><strong>Detect.</strong> Motion-activated lighting on every approach, with no dark gaps between fixtures.</p>
+    <p><strong>Document.</strong> Cameras on every entry point. Coverage matters more than resolution. Recording, alerts and remote viewing need power and internet.</p>
     <div class="nwc">
       <span class="nwc-label">Note</span>
-      <div class="nwc-body"><p>Solar-powered cameras and battery-backed exterior lights keep the perimeter covered through a power outage.</p></div>
+      <div class="nwc-body"><p>Solar-powered cameras and battery-backed exterior lights keep the perimeter covered through an outage.</p></div>
     </div>
   </div>
 
-  <!-- 1.6.3 -->
   <div class="subsection" id="doors">
     <div class="subsection-ref">1.6.3</div>
     <h3 class="subsection-title">Doors</h3>
-    <p><strong>The lock is rarely the weak point. The frame is.</strong></p>
-    <p>A standard deadbolt throws its bolt into a strike plate held by short screws in soft trim, not in the house framing. When someone kicks the door, the lock holds and the trim gives. A better lock on a weak frame leaves the real failure point in place. A frame reinforcement kit, anchored with long screws into the framing, closes the gap.</p>
-    <p>Exterior doors should be solid: wood, fiberglass or steel. Glass next to the lock lets someone break a pane and reach the thumb turn. Avoid it, or use laminated glass or security film.</p>
-    <p>A keyed deadbolt on every exterior door is the baseline. On the main door, a battery-powered keypad deadbolt is worth adding, but keep it local: no Wi-Fi, no app, no cloud. A keypad, a battery and a manual key. Add a swing bar or surface bolt inside each door. It can't be beaten from outside.</p>
-    <p><strong>The door from the garage into the house is an exterior door.</strong> It almost never gets built like one. And a garage opener left in a car parked in the driveway is a spare key for anyone who breaks a car window.</p>
-    <p>Sliding glass doors fail two ways: the latch gets defeated, or the door gets lifted off its track. A bar in the track fixes the first. A pin lock through the frame fixes the second.</p>
+    <p>The weak point is usually the frame, not the lock. A standard deadbolt's strike plate is held by short screws in soft trim. Kick the door and the trim gives. A frame reinforcement kit anchored into the house framing fixes it.</p>
+    <p>Exterior doors should be solid wood, fiberglass or steel. Avoid glass near the lock, or use laminated glass or security film.</p>
+    <p>Put a keyed deadbolt on every exterior door. On the main door, a battery-powered keypad deadbolt is worth adding if it works locally: no Wi-Fi, app or cloud. Add a swing bar or surface bolt inside each door.</p>
+    <p>The door from the garage into the house is an exterior door and should be built like one. A garage opener in a car parked in the driveway is a spare key for anyone who breaks a car window.</p>
+    <p>Sliding glass doors fail two ways: the latch is defeated or the door is lifted off its track. A bar in the track fixes the first. A pin lock through the frame fixes the second.</p>
   </div>
 
-  <!-- 1.6.4 -->
   <div class="subsection" id="windows">
     <div class="subsection-ref">1.6.4</div>
     <h3 class="subsection-title">Windows</h3>
-    <p>Windows are the second way in. Breaking glass is noisy and exposed, so most opportunists try a door first. But most households leave windows completely unaddressed.</p>
-    <p>Ground-floor windows come first. Upper windows count wherever there's a way to climb: a porch roof, a deck railing, a garage roofline or a tree limb near the house.</p>
-    <p>The standard sash lock barely slows anyone down. A pin lock through the sash into the frame keeps the window shut even if the latch is beaten, and a vent stop lets it stay open a few inches for air. Security film doesn't stop glass from breaking. It holds the pane together, which costs an intruder time and noise.</p>
-    <p>Where hardening stops, detection takes over: sensors that trip when a window opens, and glass-break sensors that hear a pane shatter.</p>
+    <p>Ground-floor windows come first. Upper windows count wherever someone can climb: a porch roof, a deck railing, a garage roofline or a tree limb.</p>
+    <p>A pin lock through the sash into the frame keeps a window shut if the latch is beaten. A vent stop lets it stay open a few inches. Security film holds broken glass together, which costs an intruder time and noise.</p>
+    <p>Contact sensors and glass-break sensors cover what hardware doesn't.</p>
   </div>
 
-  <!-- 1.6.5 -->
   <div class="subsection" id="alarm">
     <div class="subsection-ref">1.6.5</div>
     <h3 class="subsection-title">Alarm System</h3>
-    <p>The alarm system ties every other layer together. Cameras watch. Sensors detect. Lights expose. The alarm connects them into one chain: <strong>event, detection, alert, response.</strong> Without it, each piece works alone.</p>
-    <p>A complete system covers four things: contact sensors on every door and window, motion sensors inside, glass-break sensors, and cameras on the entry points.</p>
-    <p>Monitoring decides what happens when it trips. Self-monitored systems send the alert to your phone: fast, direct, and only as good as your ability to answer. Professionally monitored systems send it to a dispatch center around the clock. Both work. Know which one you have.</p>
-    <p>A system that dies when the Wi-Fi drops or the grid fails gives no coverage in the moments that matter most. <strong>Cellular backup and battery backup are not optional.</strong> Test both before you trust the system.</p>
+    <p>The alarm connects the other layers: event, detection, alert, response. A complete system has contact sensors on every door and window, motion sensors inside, glass-break sensors and cameras on the entry points.</p>
+    <p>Self-monitored systems alert your phone. Professionally monitored systems alert a dispatch center around the clock. Know which you have.</p>
+    <p>A system that stops when the Wi-Fi or the grid goes down gives no coverage when it matters. Get cellular and battery backup, and test both.</p>
   </div>
 
-  <!-- 1.6.6 -->
   <div class="subsection" id="household">
     <div class="subsection-ref">1.6.6</div>
     <h3 class="subsection-title">Household</h3>
-    <p>The innermost layer. If community and perimeter have done their job, it is rarely tested. When it is, the household needs a plan it worked out ahead of time, not one invented at 3 a.m.</p>
-    <p>The plan has one rule: <strong>consolidate, don't clear.</strong> If someone forces their way in, the household moves to one interior room with a solid, locking door and a phone, calls 911 and waits. Moving through the house to find an intruder is a job for a trained team with radios and a plan. Let the police clear the house.</p>
-    <p>Everyone in the house knows the plan, including the kids, as a reflex: where to go, what to do, and to stay put until a parent or the police say otherwise. A plan only one adult knows is not a plan.</p>
-    <p>Noise and light still work at this layer. Most intruders aren't looking for a confrontation. They're looking for an empty house or an unaware one. A barking dog, lights coming on, a voice that says the household is awake: that ends most of these before they start.</p>
-    <p><strong>Firearms</strong> are a legitimate part of a household plan for those who choose them, with three requirements and no exceptions:</p>
+    <p>The innermost layer is a plan the household works out ahead of time.</p>
+    <p>The rule is <strong>consolidate, don't clear.</strong> If someone forces their way in, the household moves to one interior room with a solid, locking door and a phone, calls 911 and waits for police. Everyone, including children, knows where to go and to stay there until a parent or the police say otherwise.</p>
+    <p>Noise and light still work: a barking dog, lights coming on, a voice saying the household is awake. Most intruders want an empty or unaware house.</p>
+    <p><strong>Firearms</strong> are a legitimate part of the plan for households that choose them, with three requirements:</p>
     <ul class="rules">
-      <li><strong>Training.</strong> Current and regular, not one course years ago.</li>
-      <li><strong>Storage.</strong> Locked against anyone not authorized, and still reachable by the adults who are, under stress and in the dark. Those two pull against each other. Solve it on purpose.</li>
-      <li><strong>Ammunition.</strong> Interior walls don't stop bullets. Know what your rounds will go through, and who is on the other side.</li>
+      <li><strong>Training.</strong> Current and regular.</li>
+      <li><strong>Storage.</strong> Locked against anyone not authorized, and reachable by the adults who are, under stress and in the dark.</li>
+      <li><strong>Ammunition.</strong> Interior walls don't stop bullets. Know what your rounds will go through.</li>
     </ul>
-    <p>If your household doesn't keep firearms, the layers above cover the realistic risks of a suburban home. A firearm is one option inside one layer. It is not the plan.</p>
-
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>An unsecured firearm in a home with children is a danger the household brought in itself. Secure storage is not negotiable.</p></div>
+      <div class="nwc-body"><p>A firearm in a home with children must be stored secured.</p></div>
     </div>
-    <p>The equipment for this system is in <a href="../s2/security.html#loadout">2.6.3 Security Loadout</a>, included with the EPICS Eval.</p>
   </div>
+
+  <div class="subsection" id="emergencies">
+    <div class="subsection-ref">1.6.7</div>
+    <h3 class="subsection-title">Emergencies</h3>
+    <p>Each emergency below has a checklist in Section 3, printed and laminated with the Black Box.</p>
+    <ul class="emerg-list">
+      <li><strong>Someone breaking in.</strong> The household has minutes to get to one room and call 911.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-6-2">3.6.2</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Coming home to a break-in.</strong> Someone may still be inside, and the scene is evidence.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-6-3">3.6.3</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Storm damage.</strong> Broken windows and doors leave the house open to weather and entry.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-6-4">3.6.4</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Extended outage.</strong> Cameras, the alarm and the lights go dark at night.<br><span class="emerg-chk">Checklists <a href="../s3/#k3-6-1">3.6.1</a>, <a href="../s3/#k3-6-5">3.6.5</a> &nbsp;·&nbsp; With the Black Box</span></li>
+    </ul>
+  </div>
+
 </section>
 
 </main>

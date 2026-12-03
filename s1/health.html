@@ -4,11 +4,11 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>1.5 Health — EPICS Dash 1</title>
-<meta name="description" content="Health is the system most people get wrong. Medication continuity, everyday care, bridging the EMS gap, the boundary of care and medical records: what actually goes wrong in a disruption. Free to read." />
+<meta name="description" content="1.5 Health: medication continuity, everyday care, bridging the EMS gap, the boundary of care and medical records, and the health emergencies EPICS plans for. Free to read." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+<link rel="stylesheet" href="../assets/css/site.css?v=16" />
 </head>
 <body>
 
@@ -23,9 +23,9 @@
       </div>
     </a>
     <div class="nav-sections">
-      <a href="./" class="nav-section-link active"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
-      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
-      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+      <a href="./" class="nav-section-link active" aria-current="page"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">The 8 Systems</div></a>
+      <a href="../s2/" class="nav-section-link"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">The Eval</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Emergency Procedures</div></a>
     </div>
     <div class="nav-actions">
       <a href="../contents.html">Contents</a>
@@ -37,10 +37,10 @@
 <!-- HEADER -->
 <header class="page-header">
   <div class="page-header-inner">
-    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; Doctrine</div>
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 1 &nbsp;·&nbsp; The 8 Systems</div>
     <h1 class="page-title">1.5 Health</h1>
-    <p class="page-tagline">The system most people get wrong. Not because they buy the wrong things, but because they plan for the wrong problems.</p>
-    <span class="access-badge">Free to read</span>
+    <p class="page-tagline">Medications, everyday care, the EMS gap and the limits of home care.</p>
+    <span class="access-badge">Free</span>
   </div>
 </header>
 
@@ -48,11 +48,13 @@
 <div class="page-contents">
   <div class="page-contents-inner">
     <span class="page-contents-label">1.5</span>
+    <a href="#overview">Overview</a>
     <a href="#medication">1.5.1 Medication Continuity</a>
     <a href="#everyday-care">1.5.2 Everyday Care</a>
     <a href="#ems-gap">1.5.3 Bridging the EMS Gap</a>
     <a href="#boundary">1.5.4 Boundary of Care</a>
     <a href="#records">1.5.5 Medical Records</a>
+    <a href="#emergencies">1.5.6 Emergencies</a>
   </div>
 </div>
 
@@ -62,92 +64,55 @@
   <div class="section-ref">1.5 · Health</div>
   <h2 class="section-title">Health</h2>
 
-  <p class="lead">The preparedness industry wants to sell you trauma kits and field surgery manuals. That is fantasy medicine.</p>
-  <p>If you are suturing a wound in your living room, something has already gone badly wrong, and a first aid kit was not going to fix it. Here is what actually goes wrong in a household during a disruption:</p>
-  <ul class="rules">
-    <li><strong>Someone runs out of medication.</strong> The most common serious medical event in any disruption, and the most preventable. Cuts rarely kill anyone during a power outage. Running out of insulin or heart medication can.</li>
-    <li><strong>A real emergency happens and help is slow.</strong> Choking, severe bleeding, cardiac arrest. They happen in normal life too. In a disruption, response times stretch from minutes to hours, and that gap is where survivable events become fatal ones.</li>
-    <li><strong>Everything else.</strong> Cuts, burns, fevers, upset stomachs, allergic reactions. The same problems as any other Tuesday. They take a stocked medicine cabinet, a good reference and common sense.</li>
-  </ul>
-  <p>Health leans on the other systems too. A CPAP, an oxygen concentrator or refrigerated insulin turns a Health problem into a Power problem. For those households, health endurance can be no longer than power endurance.</p>
-  <p>The doctrine runs in order of probability. The quiet problems first, the dramatic ones last.</p>
-
-  <div class="chapters">
-    <a class="chapter" href="#medication">
-      <div class="chapter-num">1.5.1</div>
-      <div class="chapter-name">Medication Continuity</div>
-      <p>Never run out. The number one medical emergency.</p>
-    </a>
-    <a class="chapter" href="#everyday-care">
-      <div class="chapter-num">1.5.2</div>
-      <div class="chapter-name">Everyday Care</div>
-      <p>The problems most likely to actually happen.</p>
-    </a>
-    <a class="chapter" href="#ems-gap">
-      <div class="chapter-num">1.5.3</div>
-      <div class="chapter-name">Bridging the EMS Gap</div>
-      <p>Keep someone alive until help arrives.</p>
-    </a>
-    <a class="chapter" href="#boundary">
-      <div class="chapter-num">1.5.4</div>
-      <div class="chapter-name">Boundary of Care</div>
-      <p>Know when to stop and go.</p>
-    </a>
-    <a class="chapter" href="#records">
-      <div class="chapter-num">1.5.5</div>
-      <div class="chapter-name">Medical Records</div>
-      <p>Someone has to be able to speak for you.</p>
-    </a>
+  <div class="subsection" id="overview">
+    <p>In most households, health means a medicine cabinet, prescriptions refilled when they run low, a first aid kit, and an ambulance ten minutes away. Each depends on something outside the house: an open pharmacy, a 911 call that gets through, clear roads, a phone with a signal. For some households it also depends on power: a CPAP, an oxygen concentrator or insulin in the refrigerator.</p>
+    <p>In a disruption, three things go wrong, in order of likelihood:</p>
+    <ul class="rules">
+      <li><strong>Someone runs out of medication.</strong> The most common serious medical event, and the most preventable.</li>
+      <li><strong>A real emergency happens and help is slow.</strong> Severe bleeding, choking or cardiac arrest, with response times stretched from minutes to hours.</li>
+      <li><strong>Everyday problems.</strong> Cuts, burns, fevers and allergic reactions.</li>
+    </ul>
   </div>
 
-  <!-- 1.5.1 -->
   <div class="subsection" id="medication">
     <div class="subsection-ref">1.5.1</div>
     <h3 class="subsection-title">Medication Continuity</h3>
-    <p>Keep at least a 30-day buffer on every prescription for every person in the house. Refill when you still have 30 days left, not when you're running low. Ninety days is better. Most doctors will help when you tell them it's for emergency preparedness.</p>
-    <p>The weakest-system rule applies here too. <strong>The household's health endurance is set by whoever runs out first.</strong> A 90-day supply of one medication and a 4-day supply of another is 4 days.</p>
-
+    <p>Keep at least a 30-day buffer on every prescription for every person in the house, where your doctor and insurer allow it. Refill with 30 days left. Ninety days is better.</p>
+    <p>The household's health endurance is set by whoever runs out first. A 90-day supply of one medication and a 4-day supply of another is 4 days.</p>
     <div class="nwc nwc-warning">
       <span class="nwc-label">Warning</span>
-      <div class="nwc-body"><p>Never stop a prescription abruptly without medical guidance. Some, including seizure medications, blood pressure and heart medications, steroids and many psychiatric medications, can cause dangerous withdrawal or rebound effects when stopped suddenly.</p></div>
+      <div class="nwc-body"><p>Never stop a prescription abruptly without medical guidance. Seizure, blood pressure and heart medications, steroids and many psychiatric medications can cause dangerous withdrawal or rebound effects.</p></div>
     </div>
     <div class="nwc nwc-caution">
       <span class="nwc-label">Caution</span>
-      <div class="nwc-body"><p>Medications that need refrigeration are a Power problem. Know how long each one stays good without power before the outage starts. Ask your pharmacist, not the internet.</p></div>
+      <div class="nwc-body"><p>Know how long each refrigerated medication stays good without power before an outage. Ask your pharmacist.</p></div>
     </div>
   </div>
 
-  <!-- 1.5.2 -->
   <div class="subsection" id="everyday-care">
     <div class="subsection-ref">1.5.2</div>
     <h3 class="subsection-title">Everyday Care</h3>
-    <p>Everyday medical problems aren't dangerous. They're degrading. A family member flattened by a fever or sidelined by an untreated injury takes capability away from the household at exactly the moment it's needed. Minor problems managed well stay minor. Minor problems ignored compound.</p>
-    <p>Keep a stock of the over-the-counter medications your household already uses, and use what you have and replace what you use. Buy a good pre-built kit rather than a cart of loose supplies. You're paying for someone else's expertise about what belongs in it. Then add what your household specifically needs.</p>
-    <p>Keep a printed first aid reference with the kit, in a central place every adult knows. The answer should be in your hands in seconds, not on a screen that needs power and a signal.</p>
+    <p>An untreated fever or injury takes a person out of the household's work when they're needed most. Keep a stock of the over-the-counter medications the household already uses, and replace what you use.</p>
+    <p>Buy a good pre-built first aid kit and add what the household specifically needs. Keep a printed first aid reference with it, in a central place every adult knows.</p>
   </div>
 
-  <!-- 1.5.3 -->
   <div class="subsection" id="ems-gap">
     <div class="subsection-ref">1.5.3</div>
     <h3 class="subsection-title">Bridging the EMS Gap</h3>
-    <p>Three emergencies account for most of the situations where what the household does decides the outcome: <strong>severe bleeding, choking and cardiac arrest.</strong></p>
-    <p>Each one takes specific equipment and specific training, and they come as a pair. Equipment without training is expensive decoration. Training without equipment has a ceiling. You need both.</p>
+    <p>Three emergencies are where what the household does decides the outcome: <strong>severe bleeding, choking and cardiac arrest.</strong> Each takes both equipment and training.</p>
     <ul class="rules">
-      <li><strong>Severe bleeding.</strong> A tourniquet and hemostatic gauze, and a Stop the Bleed course. About two hours, often free.</li>
-      <li><strong>Choking.</strong> CPR and first aid training that covers adults, children and infants. The techniques differ, and the differences matter.</li>
+      <li><strong>Severe bleeding.</strong> A tourniquet, hemostatic gauze and a Stop the Bleed course (about two hours, often free).</li>
+      <li><strong>Choking.</strong> CPR and first aid training that covers adults, children and infants. The techniques differ.</li>
       <li><strong>Cardiac arrest.</strong> CPR keeps blood moving. An AED restarts the heart. Modern AEDs talk you through it and won't shock unless a shock is needed.</li>
     </ul>
-    <p>The goal is not to replace professional care. It is to keep someone alive long enough to get it. <strong>Stabilize. Maintain. Transfer.</strong></p>
-    <p>Skills decay. A certification earned two years ago and never practiced is not a capability. It's a memory. Renew it.</p>
+    <p>The goal is to keep someone alive until professional care arrives: stabilize, maintain, transfer. Renew certifications before they lapse.</p>
   </div>
 
-  <!-- 1.5.4 -->
   <div class="subsection" id="boundary">
     <div class="subsection-ref">1.5.4</div>
     <h3 class="subsection-title">Boundary of Care</h3>
-    <p>The most dangerous medical decision in a disruption isn't doing the wrong thing. It's convincing yourself you can handle something that needs a hospital.</p>
-    <p>Treating a condition beyond your ability doesn't keep someone out of the emergency room. It just gets them there later, and in worse shape. A prepared household stabilizes and gives basic care. It does not give definitive treatment.</p>
-    <p>A fever, you can manage. A broken bone, you can splint and watch. These cross the line, every time:</p>
+    <p>A prepared household stabilizes and gives basic care. It doesn't give definitive treatment. Treating beyond your ability delays the hospital and makes the outcome worse.</p>
+    <p>These always need professional care:</p>
     <ul class="rules">
       <li>Chest pain or pressure</li>
       <li>Trouble breathing that doesn't resolve</li>
@@ -155,19 +120,31 @@
       <li>A severe allergic reaction</li>
       <li>Bleeding that won't stop</li>
       <li>Loss of consciousness, or a first-ever seizure</li>
-      <li>Anything that is getting worse instead of better</li>
+      <li>Anything getting worse instead of better</li>
     </ul>
-    <p><strong>Know your ceiling. Know when you've hit it. Then stabilize, evacuate and hand off, as fast as possible.</strong></p>
   </div>
 
-  <!-- 1.5.5 -->
   <div class="subsection" id="records">
     <div class="subsection-ref">1.5.5</div>
     <h3 class="subsection-title">Medical Records</h3>
-    <p>If you're incapacitated, someone else has to speak for you. Responders need your medications, allergies, conditions and doctors, and they may not be able to pull them up from a system that's down.</p>
-    <p>Keep a medical profile for every person in the house, in three places: a printed copy with your emergency supplies, a digital copy you can reach from any device, and a copy with a trusted person outside the house. In every EPICS Black Box, the printed copy lives in the NOX Box.</p>
-    <p>The equipment for this system is in <a href="../s2/health.html#loadout">2.5.3 Health Loadout</a>, included with the EPICS Eval.</p>
+    <p>Responders need each person's medications, allergies, conditions and doctors, and may not be able to look them up. Keep a medical profile for everyone in the house in three places: printed with your emergency supplies, digital on any device, and with a trusted person outside the house. In every EPICS Black Box, the printed copy goes in the NOX Box.</p>
   </div>
+
+  <div class="subsection" id="emergencies">
+    <div class="subsection-ref">1.5.6</div>
+    <h3 class="subsection-title">Emergencies</h3>
+    <p>Each emergency below has a checklist in Section 3, printed and laminated with the Black Box.</p>
+    <ul class="emerg-list">
+      <li><strong>Medical emergency.</strong> Call 911 and start care. In a disruption, help can take hours instead of minutes.<br><span class="emerg-chk">Checklists <a href="../s3/#k3-5-1">3.5.1</a>, <a href="../s3/#k3-5-4">3.5.4</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Severe bleeding.</strong> Uncontrolled bleeding can be fatal in minutes.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-5-2">3.5.2</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Choking.</strong> A blocked airway has to be cleared before help can arrive.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-5-3">3.5.3</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Medication at risk.</strong> The pharmacy is closed, or refrigerated medication is warming without power.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-5-5">3.5.5</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Medical equipment without power.</strong> A CPAP, oxygen concentrator or other powered device stops with the grid.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-5-6">3.5.6</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Heat or cold injury.</strong> Without heating or cooling, heat illness and hypothermia become real risks.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-5-7">3.5.7</a> &nbsp;·&nbsp; With the Black Box</span></li>
+      <li><strong>Deciding to go to the hospital.</strong> Some conditions always need professional care, even when getting there is hard.<br><span class="emerg-chk">Checklist <a href="../s3/#k3-5-8">3.5.8</a> &nbsp;·&nbsp; With the Black Box</span></li>
+    </ul>
+  </div>
+
 </section>
 
 </main>
