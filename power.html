@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2.1 Power — EPICS Dash 1</title>
+<meta name="description" content="2.1 Power: the power system in a typical South Jersey house, how it fails. Free preview; the Loadout and maintenance checklist are included with the EPICS Eval." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-brand" aria-label="EPICS Dash 1 home">
+      <img src="../assets/img/logo.png" alt="EPICS" />
+      <div>
+        <div class="nav-brand-text">EPICS Dash 1</div>
+        <div class="nav-brand-sub">Engineered for Endurance</div>
+      </div>
+    </a>
+    <div class="nav-sections">
+      <a href="../s1/" class="nav-section-link"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
+      <a href="./" class="nav-section-link active"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+    </div>
+    <div class="nav-actions">
+      <a href="../contents.html">Contents</a>
+      <a href="../index.html#eval" class="btn-nav-cta">Book an Eval</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="page-header">
+  <div class="page-header-inner">
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 2 &nbsp;·&nbsp; Systems</div>
+    <h1 class="page-title">2.1 Power</h1>
+    <p class="page-tagline">What your house runs on and how it fails. Doctrine for this system is in <a href="../s1/power.html">1.1 Power</a>.</p>
+    <span class="access-badge">Free preview</span>
+  </div>
+</header>
+
+<!-- IN-PAGE CONTENTS -->
+<div class="page-contents">
+  <div class="page-contents-inner">
+    <span class="page-contents-label">2.1</span>
+    <a href="#overview">2.1.1 Overview</a>
+    <a href="#failure-modes">2.1.2 Failure Modes</a>
+    <a href="#loadout">2.1.3 – 2.1.4 Loadout &amp; Checklist · With the Eval</a>
+  </div>
+</div>
+
+<main class="doc">
+
+<section class="doc-section">
+  <div class="section-ref">2.1 · Power</div>
+  <h2 class="section-title">Power</h2>
+
+  <!-- 2.1.1 -->
+  <div class="subsection" id="overview">
+    <div class="subsection-ref">2.1.1</div>
+    <h3 class="subsection-title">Overview</h3>
+    <p>In a typical South Jersey house, every watt comes from one place: the grid. It comes in through one meter and one panel, and from there it runs everything, including a lot of things people don't think of as electric. The gas furnace's blower. The sump pump. The well pump. The garage door.</p>
+    <p>Many houses here also have rooftop solar. Most of it is grid-tied, which means it shuts off when the grid does (see <a href="../s1/power.html#generation">1.1.1</a>). Gas service and propane are the other energy sources in most homes, and they matter for heat and cooking, covered in <a href="air.html">2.2 Air</a> and <a href="food.html">2.4 Food</a>.</p>
+    <p>Power depends on nothing else in the house. Everything else depends on it. That makes it the first system to build.</p>
+    <p><strong>Before you buy anything, know your critical loads:</strong> the handful of things that have to keep running. For most households that's the refrigerator, any medical equipment, phones and radios, light, and a pump or two. Size everything to that list, not to the whole house.</p>
+  </div>
+
+  <!-- 2.1.2 -->
+  <div class="subsection" id="failure-modes">
+    <div class="subsection-ref">2.1.2</div>
+    <h3 class="subsection-title">Failure Modes</h3>
+    <table class="load-table">
+      <thead><tr><th>Failure</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td>Grid outage</td><td>The most common failure. Power drops with no warning and no restoration time, and every grid-dependent system stops at once.</td></tr>
+        <tr><td>Grid-tied solar</td><td>The panels are producing and none of it reaches the house. The inverter shut down with the grid.</td></tr>
+        <tr><td>Battery, no panels</td><td>A power station without solar runs down once. It's a countdown, not a system.</td></tr>
+        <tr><td>Heat on the battery</td><td>Space heaters and electric cooking drain a power station in hours and take the critical loads down with it.</td></tr>
+        <tr><td>Generator neglect</td><td>Stale fuel, old oil and a dead starter battery. The generator that hasn't run since last winter may not run now.</td></tr>
+        <tr><td>One propane tank</td><td>It runs out, and cooking stops. Two full tanks is the floor, not the ceiling.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 2.1.3 – 2.1.4 -->
+  <div class="subsection" id="loadout">
+    <span id="maintenance"></span>
+    <div class="subsection-ref">2.1.3 – 2.1.4</div>
+    <h3 class="subsection-title">Loadout &amp; Maintenance Checklist</h3>
+    <p>The Power Loadout lists the equipment that takes this system to 14 days, in two tiers, Baseline and Resilient: each item, what it's for and what it costs. The maintenance checklist keeps it ready.</p>
+    <p>Both are part of Section 2, included with the <a href="../index.html#eval">EPICS Eval</a>. After the Eval you'll have what you need to build it yourself, or to have EPICS build it.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- NEXT -->
+<div class="next-bar">
+  <div class="next-bar-inner">
+    <a href="air.html" class="next-bar-link">
+      <div class="next-bar-label">Next · 2.2</div>
+      <div class="next-bar-title">Air &rarr;</div>
+    </a>
+    <a href="../contents.html" class="btn btn-ghost">Contents</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-brand">EPICS Dash 1</div>
+  <div class="footer-copy">Engineered for Endurance &middot; &copy; 2026 EPICS Consulting, LLC &middot; South Jersey</div>
+</footer>
+
+</body>
+</html>

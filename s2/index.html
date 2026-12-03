@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Section 2: Systems — EPICS Dash 1</title>
+<meta name="description" content="Section 2 of EPICS Dash 1: your house as a system of systems. How the eight systems depend on each other, how each one fails, and the Loadout that gets it to 14 days. Free to read." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-brand" aria-label="EPICS Dash 1 home">
+      <img src="../assets/img/logo.png" alt="EPICS" />
+      <div>
+        <div class="nav-brand-text">EPICS Dash 1</div>
+        <div class="nav-brand-sub">Engineered for Endurance</div>
+      </div>
+    </a>
+    <div class="nav-sections">
+      <a href="../s1/" class="nav-section-link"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
+      <a href="./" class="nav-section-link active" aria-current="page"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+    </div>
+    <div class="nav-actions">
+      <a href="../contents.html">Contents</a>
+      <a href="../index.html#eval" class="btn-nav-cta">Book an Eval</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="page-header">
+  <div class="page-header-inner">
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 2</div>
+    <h1 class="page-title">Systems</h1>
+    <p class="page-tagline">Your house, system by system: what it runs on, how it fails, and what to have on hand.</p>
+    <span class="access-badge">Free preview</span>
+  </div>
+</header>
+
+<!-- IN-PAGE CONTENTS -->
+<div class="page-contents">
+  <div class="page-contents-inner">
+    <span class="page-contents-label">2.0</span>
+    <a href="#system-of-systems">2.0.1 System of Systems</a>
+    <a href="#layout">2.0.2 How Each Chapter Works</a>
+    <a href="#loadouts">2.0.3 Loadouts</a>
+    <a href="#chapters">2.1–2.8 The Systems</a>
+  </div>
+</div>
+
+<main class="doc">
+
+<section class="doc-section">
+  <div class="section-ref">2.0 · Introduction</div>
+  <h2 class="section-title">Introduction</h2>
+
+  <!-- 2.0.1 -->
+  <div class="subsection" id="system-of-systems">
+    <div class="subsection-ref">2.0.1</div>
+    <h3 class="subsection-title">The House as a System of Systems</h3>
+    <p>Section 1 is the doctrine: how each system should work. Section 2 is the hardware: what your house actually runs on, how it breaks, and what to keep on hand.</p>
+    <p>A pilot doesn't learn the hydraulic system in isolation. They learn what it powers, what powers it, and what else goes when it goes. A house works the same way. Pull one system and you find it wired into three others.</p>
+    <p>Power is the one wired into everything:</p>
+
+    <table class="load-table">
+      <thead><tr><th>When the power goes</th><th>You also lose</th></tr></thead>
+      <tbody>
+        <tr><td>Air</td><td>The furnace blower and igniter, the air conditioning, and every fan in the house.</td></tr>
+        <tr><td>Water</td><td>The well pump, if you have one. Municipal pressure, if the pumping stations go down too.</td></tr>
+        <tr><td>Food</td><td>The refrigerator, the freezer and an electric stove.</td></tr>
+        <tr><td>Health</td><td>CPAPs, oxygen concentrators and anything kept in the fridge, like insulin.</td></tr>
+        <tr><td>Security</td><td>Cameras, motion lights and the alarm panel, unless they have backup.</td></tr>
+        <tr><td>Comms</td><td>Internet, home phones and, within hours, the cell towers.</td></tr>
+        <tr><td>Sanitation</td><td>The sump pump, and the ejector pump in a basement bathroom.</td></tr>
+      </tbody>
+    </table>
+
+    <p>Water is the second hub: Food, Health and Sanitation all draw on it. That's why the weakest-system rule from Section 1 matters so much. <strong>A failure rarely stays in one system.</strong></p>
+  </div>
+
+  <!-- 2.0.2 -->
+  <div class="subsection" id="layout">
+    <div class="subsection-ref">2.0.2</div>
+    <h3 class="subsection-title">How Each Chapter Works</h3>
+    <p>Every system in Section 2 follows the same four parts, in the same order, so you always know where to look:</p>
+    <ul class="rules">
+      <li><strong>.1 Overview.</strong> What the system is in a typical South Jersey house, and what it depends on.</li>
+      <li><strong>.2 Failure Modes.</strong> The specific ways it breaks. Most of them are quiet.</li>
+      <li><strong>.3 Loadout.</strong> The equipment that gets the system to 14 days. Included with the Eval.</li>
+      <li><strong>.4 Maintenance Checklist.</strong> One short list. Equipment you never check is equipment you don't have. Included with the Eval.</li>
+    </ul>
+    <p>The numbers follow the same rule as the rest of the manual. 2.3 is Water, so 2.3.3 is the Water Loadout.</p>
+  </div>
+
+  <!-- 2.0.3 -->
+  <div class="subsection" id="loadouts">
+    <div class="subsection-ref">2.0.3</div>
+    <h3 class="subsection-title">Loadouts</h3>
+    <p>A Loadout is the equipment EPICS recommends for one system: the specific products we would put in our own house, chosen to work together and to reach the 14-day standard.</p>
+    <p>The Loadouts and maintenance checklists are included with the <a href="../index.html#eval">EPICS Eval</a>. The overview and failure modes of every system are free to read here. The Eval measures where your house stands, and the Loadouts show what it takes to close the gaps. After that, it's your call:</p>
+    <ul class="rules">
+      <li><strong>Do it yourself.</strong> Every Loadout lists the products, what each one is for and what it costs. Everything you need to build it on your own.</li>
+      <li><strong>The EPICS Black Box.</strong> The coordinated equipment, configured for your household and organized around one cabinet, with Section 3: Emergency Procedures written around it.</li>
+      <li><strong>Custom Solutions.</strong> Solar, batteries, wells, backup heating and cooling, and security, coordinated by EPICS.</li>
+    </ul>
+    <p>Whichever path you choose, the standard is the same.</p>
+
+  </div>
+</section>
+
+<!-- 2.1–2.8 -->
+<section class="doc-section" id="chapters">
+  <div class="section-ref">2.1 – 2.8 · The Systems</div>
+  <h2 class="section-title">The Systems</h2>
+
+  <div class="chapters">
+    <a class="chapter" href="power.html"><div class="chapter-num">2.1</div><div class="chapter-name">Power</div><p>Grid, generators, batteries and fuel.</p><div class="chapter-status">Preview &rarr;</div></a>
+    <a class="chapter" href="air.html"><div class="chapter-num">2.2</div><div class="chapter-name">Air</div><p>Heat, cooling, filtration and CO detection.</p><div class="chapter-status">Preview &rarr;</div></a>
+    <a class="chapter" href="water.html"><div class="chapter-num">2.3</div><div class="chapter-name">Water</div><p>Storage, sources and treatment.</p><div class="chapter-status">Preview &rarr;</div></a>
+    <a class="chapter" href="food.html"><div class="chapter-num">2.4</div><div class="chapter-name">Food</div><p>The living pantry, cooking and reserves.</p><div class="chapter-status">Preview &rarr;</div></a>
+    <a class="chapter" href="health.html"><div class="chapter-num">2.5</div><div class="chapter-name">Health</div><p>Medications, first aid and emergency equipment.</p><div class="chapter-status">Preview &rarr;</div></a>
+    <a class="chapter" href="security.html"><div class="chapter-num">2.6</div><div class="chapter-name">Security</div><p>Doors, windows, lighting, cameras and alarms.</p><div class="chapter-status">Preview &rarr;</div></a>
+    <a class="chapter" href="comms.html"><div class="chapter-num">2.7</div><div class="chapter-name">Comms</div><p>Weather radio, two-way radios, satellite and print.</p><div class="chapter-status">Preview &rarr;</div></a>
+    <a class="chapter" href="sanitation.html"><div class="chapter-num">2.8</div><div class="chapter-name">Sanitation</div><p>Hygiene, waste, greywater and trash.</p><div class="chapter-status">Preview &rarr;</div></a>
+  </div>
+</section>
+
+</main>
+
+<!-- NEXT -->
+<div class="next-bar">
+  <div class="next-bar-inner">
+    <a href="power.html" class="next-bar-link">
+      <div class="next-bar-label">Next · 2.1</div>
+      <div class="next-bar-title">Power &rarr;</div>
+    </a>
+    <a href="../contents.html" class="btn btn-ghost">Contents</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-brand">EPICS Dash 1</div>
+  <div class="footer-copy">Engineered for Endurance &middot; &copy; 2026 EPICS Consulting, LLC &middot; South Jersey</div>
+</footer>
+
+</body>
+</html>

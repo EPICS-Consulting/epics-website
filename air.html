@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>2.2 Air — EPICS Dash 1</title>
+<meta name="description" content="2.2 Air: heating, cooling and air quality in a typical South Jersey house, how they fail. Free preview; the Loadout and maintenance checklist are included with the EPICS Eval." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="../assets/css/site.css?v=14" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="site-nav">
+  <div class="nav-inner">
+    <a href="../index.html" class="nav-brand" aria-label="EPICS Dash 1 home">
+      <img src="../assets/img/logo.png" alt="EPICS" />
+      <div>
+        <div class="nav-brand-text">EPICS Dash 1</div>
+        <div class="nav-brand-sub">Engineered for Endurance</div>
+      </div>
+    </a>
+    <div class="nav-sections">
+      <a href="../s1/" class="nav-section-link"><div class="nav-sec-ref">Sec 1</div><div class="nav-sec-label">Doctrine</div></a>
+      <a href="./" class="nav-section-link active"><div class="nav-sec-ref">Sec 2</div><div class="nav-sec-label">Systems</div></a>
+      <a href="../s3/" class="nav-section-link"><div class="nav-sec-ref">Sec 3</div><div class="nav-sec-label">Procedures</div></a>
+    </div>
+    <div class="nav-actions">
+      <a href="../contents.html">Contents</a>
+      <a href="../index.html#eval" class="btn-nav-cta">Book an Eval</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="page-header">
+  <div class="page-header-inner">
+    <div class="page-designation">EPICS Dash 1 &nbsp;·&nbsp; Section 2 &nbsp;·&nbsp; Systems</div>
+    <h1 class="page-title">2.2 Air</h1>
+    <p class="page-tagline">What your house runs on and how it fails. Doctrine for this system is in <a href="../s1/air.html">1.2 Air</a>.</p>
+    <span class="access-badge">Free preview</span>
+  </div>
+</header>
+
+<!-- IN-PAGE CONTENTS -->
+<div class="page-contents">
+  <div class="page-contents-inner">
+    <span class="page-contents-label">2.2</span>
+    <a href="#overview">2.2.1 Overview</a>
+    <a href="#failure-modes">2.2.2 Failure Modes</a>
+    <a href="#loadout">2.2.3 – 2.2.4 Loadout &amp; Checklist · With the Eval</a>
+  </div>
+</div>
+
+<main class="doc">
+
+<section class="doc-section">
+  <div class="section-ref">2.2 · Air</div>
+  <h2 class="section-title">Air</h2>
+
+  <!-- 2.2.1 -->
+  <div class="subsection" id="overview">
+    <div class="subsection-ref">2.2.1</div>
+    <h3 class="subsection-title">Overview</h3>
+    <p>Most South Jersey houses heat with a gas forced-air furnace and cool with central air. Some run on oil, a heat pump or electric baseboard. Almost all of them have one thing in common: <strong>nothing runs without electricity.</strong> The furnace needs power for its blower and igniter. The air conditioner, the heat pump and every fan in the house are electric.</p>
+    <p>That makes Air the system most tightly wired to Power. Lose the grid in January and the house starts cooling by the hour. Lose it in July and the upstairs is unlivable by the afternoon.</p>
+    <p>The air itself is the other half of the job. The HVAC filter is the only thing cleaning it, and plug-in CO detectors are often the only thing watching it. In an outage, both stop.</p>
+  </div>
+
+  <!-- 2.2.2 -->
+  <div class="subsection" id="failure-modes">
+    <div class="subsection-ref">2.2.2</div>
+    <h3 class="subsection-title">Failure Modes</h3>
+    <table class="load-table">
+      <thead><tr><th>Failure</th><th>What happens</th></tr></thead>
+      <tbody>
+        <tr><td>Furnace stops</td><td>The gas is still on and the furnace still won't run. No power, no blower, no heat.</td></tr>
+        <tr><td>Frozen pipes</td><td>A house that drops below freezing splits pipes. The Water system goes down, and the house floods when service comes back.</td></tr>
+        <tr><td>Heat wave, no AC</td><td>Indoor heat builds day after day. The very young, the very old and the sick are at risk first.</td></tr>
+        <tr><td>Improvised heat</td><td>A grill, oven or generator used for warmth fills the house with carbon monoxide.</td></tr>
+        <tr><td>Dead detectors</td><td>Plug-in CO detectors go dark with the grid, in the same outage that brings out the generators and heaters.</td></tr>
+        <tr><td>Smoke event</td><td>Wildfire smoke settles over the region. The house leaks it in, and there's no clean room to retreat to.</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 2.2.3 – 2.2.4 -->
+  <div class="subsection" id="loadout">
+    <span id="maintenance"></span>
+    <div class="subsection-ref">2.2.3 – 2.2.4</div>
+    <h3 class="subsection-title">Loadout &amp; Maintenance Checklist</h3>
+    <p>The Air Loadout lists the equipment that takes this system to 14 days, in two tiers, Baseline and Resilient: each item, what it's for and what it costs. The maintenance checklist keeps it ready.</p>
+    <p>Both are part of Section 2, included with the <a href="../index.html#eval">EPICS Eval</a>. After the Eval you'll have what you need to build it yourself, or to have EPICS build it.</p>
+  </div>
+</section>
+
+</main>
+
+<!-- NEXT -->
+<div class="next-bar">
+  <div class="next-bar-inner">
+    <a href="water.html" class="next-bar-link">
+      <div class="next-bar-label">Next · 2.3</div>
+      <div class="next-bar-title">Water &rarr;</div>
+    </a>
+    <a href="../contents.html" class="btn btn-ghost">Contents</a>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-brand">EPICS Dash 1</div>
+  <div class="footer-copy">Engineered for Endurance &middot; &copy; 2026 EPICS Consulting, LLC &middot; South Jersey</div>
+</footer>
+
+</body>
+</html>
